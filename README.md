@@ -83,7 +83,7 @@ Diez consultas de solo lectura desde el SQL Server local sobre las tres bases (`
 
 - El navegador **nunca** se conecta a la base: lo hace el backend de cada instalación.
 - La **administración global** conecta el backend directamente a las tres bases, sin transacción común; cada sucursal informa su resultado por separado.
-- Diagramas en [`docs/`](docs/): `diagrama-arquitectura.svg` y `diagrama-ER.svg` (31 tablas).
+- Diagramas en [`docs/`](docs/): `diagrama-arquitectura.svg` y `diagrama-ER.svg` (31 tablas; también en PNG: `diagrama-ER.png`).
 
 ## 3. Requisitos
 

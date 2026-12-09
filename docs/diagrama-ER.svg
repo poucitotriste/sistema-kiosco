@@ -1,1 +1,902 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 1042" width="1070" font-family="Segoe UI, Arial, sans-serif"><rect width="100%" height="100%" fill="#f7f8fa"/><text x="20" y="28" font-size="17" font-weight="700" fill="#222">Modelo entidad-relación: esquema kfc (cada sucursal tiene el mismo esquema)</text><text x="20" y="44" font-size="11" fill="#e4002b">Rojo = tablas de inventario, promociones, bitácora global y socios con puntos (scripts 16 a 19)</text><path d="M235,173 C275,173 275,72 235,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M235,319 C275,319 275,173 235,173" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M235,435 C275,435 275,319 235,319" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M235,521 C275,521 275,173 235,173" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M235,622 C275,622 275,173 235,173" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M235,768 C275,768 275,622 235,622" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M235,869 C275,869 275,622 235,622" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,319 C545,319 545,203 505,203" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,319 C545,319 545,72 505,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,420 C545,420 545,72 505,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M290,420 C262.5,420 262.5,173 235,173" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,551 C545,551 545,420 505,420" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,667 C545,667 545,420 505,420" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,667 C667.5,667 667.5,72 830,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,959 C545,959 545,813 505,813" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M505,959 C545,959 545,420 505,420" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,158 C815,158 815,72 775,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,274 C815,274 815,158 775,158" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M560,274 C532.5,274 532.5,72 505,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,360 C802.5,360 802.5,72 830,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M560,360 C532.5,360 532.5,72 505,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,506 C815,506 815,360 775,360" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,506 C815,506 815,274 775,274" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M830,72 C532.5,72 532.5,319 235,319" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,72 C1085,72 1085,813 1045,813" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,233 C1085,233 1085,72 1045,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M830,233 C532.5,233 532.5,173 235,173" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,364 C1085,364 1085,233 1045,233" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,495 C1085,495 1085,72 1045,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,495 C1085,495 1085,626 1045,626" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,727 C1085,727 1085,72 1045,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,929 C1085,929 1085,72 1045,72" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M1045,929 C1085,929 1085,813 1045,813" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,607 C802.5,607 802.5,813 830,813" fill="none" stroke="#9aa4b2" stroke-width="1"/><path d="M775,753 C815,753 815,607 775,607" fill="none" stroke="#9aa4b2" stroke-width="1"/><g><rect x="20" y="60" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="60" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="75" fill="#fff" font-size="12" font-weight="700">empresa</text><text x="28" y="98" font-size="11" font-weight="700" fill="#222">🔑 ruc</text><text x="28" y="113" font-size="11"  fill="#222">razon_social</text><text x="28" y="128" font-size="11"  fill="#222">direccion_matriz</text></g><g><rect x="20" y="161" width="215" height="120" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="161" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="176" fill="#fff" font-size="12" font-weight="700">sucursal</text><text x="28" y="199" font-size="11" font-weight="700" fill="#222">🔑 codigo</text><text x="28" y="214" font-size="11"  fill="#222">nodo</text><text x="28" y="229" font-size="11"  fill="#222">ruc (FK)</text><text x="28" y="244" font-size="11"  fill="#222">nombre</text><text x="28" y="259" font-size="11"  fill="#222">ciudad</text><text x="28" y="274" font-size="11"  fill="#222">establecimiento</text></g><g><rect x="20" y="307" width="215" height="90" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="307" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="322" fill="#fff" font-size="12" font-weight="700">kiosco</text><text x="28" y="345" font-size="11" font-weight="700" fill="#222">🔑 codigo</text><text x="28" y="360" font-size="11"  fill="#222">sucursal (FK)</text><text x="28" y="375" font-size="11"  fill="#222">punto_emision</text><text x="28" y="390" font-size="11"  fill="#222">activo</text></g><g><rect x="20" y="423" width="215" height="60" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="423" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="438" fill="#fff" font-size="12" font-weight="700">contador_factura</text><text x="28" y="461" font-size="11" font-weight="700" fill="#222">🔑 kiosco (FK)</text><text x="28" y="476" font-size="11"  fill="#222">ultimo</text></g><g><rect x="20" y="509" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="509" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="524" fill="#fff" font-size="12" font-weight="700">contador_turno</text><text x="28" y="547" font-size="11" font-weight="700" fill="#222">🔑 sucursal (FK)</text><text x="28" y="562" font-size="11" font-weight="700" fill="#222">🔑 dia</text><text x="28" y="577" font-size="11"  fill="#222">ultimo</text></g><g><rect x="20" y="610" width="215" height="120" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="610" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="625" fill="#fff" font-size="12" font-weight="700">cuenta_personal</text><text x="28" y="648" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="28" y="663" font-size="11"  fill="#222">usuario</text><text x="28" y="678" font-size="11"  fill="#222">sucursal (FK)</text><text x="28" y="693" font-size="11"  fill="#222">rol</text><text x="28" y="708" font-size="11"  fill="#222">clave_hash</text><text x="28" y="723" font-size="11"  fill="#222">activa</text></g><g><rect x="20" y="756" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="20" y="756" width="215" height="22" rx="5" fill="#44546a"/><text x="28" y="771" fill="#fff" font-size="12" font-weight="700">sesion_personal</text><text x="28" y="794" font-size="11" font-weight="700" fill="#222">🔑 token_hash</text><text x="28" y="809" font-size="11"  fill="#222">cuenta (FK)</text><text x="28" y="824" font-size="11"  fill="#222">expira</text></g><g><rect x="20" y="857" width="215" height="120" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="20" y="857" width="215" height="22" rx="5" fill="#e4002b"/><text x="28" y="872" fill="#fff" font-size="12" font-weight="700">registro_global</text><text x="28" y="895" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="28" y="910" font-size="11"  fill="#222">cuenta (FK)</text><text x="28" y="925" font-size="11"  fill="#222">accion</text><text x="28" y="940" font-size="11"  fill="#222">sucursal</text><text x="28" y="955" font-size="11"  fill="#222">sku</text><text x="28" y="970" font-size="11"  fill="#222">resultado</text></g><g><rect x="290" y="60" width="215" height="105" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="290" y="60" width="215" height="22" rx="5" fill="#44546a"/><text x="298" y="75" fill="#fff" font-size="12" font-weight="700">producto</text><text x="298" y="98" font-size="11" font-weight="700" fill="#222">🔑 sku</text><text x="298" y="113" font-size="11"  fill="#222">nombre</text><text x="298" y="128" font-size="11"  fill="#222">descripcion</text><text x="298" y="143" font-size="11"  fill="#222">imagen</text><text x="298" y="158" font-size="11"  fill="#222">activo</text></g><g><rect x="290" y="191" width="215" height="90" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="290" y="191" width="215" height="22" rx="5" fill="#44546a"/><text x="298" y="206" fill="#fff" font-size="12" font-weight="700">categoria</text><text x="298" y="229" font-size="11" font-weight="700" fill="#222">🔑 codigo</text><text x="298" y="244" font-size="11"  fill="#222">nombre</text><text x="298" y="259" font-size="11"  fill="#222">orden</text><text x="298" y="274" font-size="11"  fill="#222">activa</text></g><g><rect x="290" y="307" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="290" y="307" width="215" height="22" rx="5" fill="#44546a"/><text x="298" y="322" fill="#fff" font-size="12" font-weight="700">categoria_producto</text><text x="298" y="345" font-size="11" font-weight="700" fill="#222">🔑 categoria (FK)</text><text x="298" y="360" font-size="11" font-weight="700" fill="#222">🔑 sku (FK)</text><text x="298" y="375" font-size="11"  fill="#222">posicion</text></g><g><rect x="290" y="408" width="215" height="105" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="290" y="408" width="215" height="22" rx="5" fill="#44546a"/><text x="298" y="423" fill="#fff" font-size="12" font-weight="700">oferta</text><text x="298" y="446" font-size="11" font-weight="700" fill="#222">🔑 sucursal (FK)</text><text x="298" y="461" font-size="11" font-weight="700" fill="#222">🔑 sku (FK)</text><text x="298" y="476" font-size="11"  fill="#222">pvp</text><text x="298" y="491" font-size="11"  fill="#222">iva_pct</text><text x="298" y="506" font-size="11"  fill="#222">disponible</text></g><g><rect x="290" y="539" width="215" height="90" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="290" y="539" width="215" height="22" rx="5" fill="#e4002b"/><text x="298" y="554" fill="#fff" font-size="12" font-weight="700">inventario</text><text x="298" y="577" font-size="11" font-weight="700" fill="#222">🔑 sucursal</text><text x="298" y="592" font-size="11" font-weight="700" fill="#222">🔑 sku</text><text x="298" y="607" font-size="11"  fill="#222">existencias</text><text x="298" y="622" font-size="11"  fill="#222">minimo</text></g><g><rect x="290" y="655" width="215" height="120" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="290" y="655" width="215" height="22" rx="5" fill="#e4002b"/><text x="298" y="670" fill="#fff" font-size="12" font-weight="700">movimiento_inventario</text><text x="298" y="693" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="298" y="708" font-size="11"  fill="#222">sucursal</text><text x="298" y="723" font-size="11"  fill="#222">sku</text><text x="298" y="738" font-size="11"  fill="#222">tipo</text><text x="298" y="753" font-size="11"  fill="#222">cantidad</text><text x="298" y="768" font-size="11"  fill="#222">pedido (FK)</text></g><g><rect x="290" y="801" width="215" height="120" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="290" y="801" width="215" height="22" rx="5" fill="#e4002b"/><text x="298" y="816" fill="#fff" font-size="12" font-weight="700">promocion</text><text x="298" y="839" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="298" y="854" font-size="11"  fill="#222">nombre</text><text x="298" y="869" font-size="11"  fill="#222">porcentaje</text><text x="298" y="884" font-size="11"  fill="#222">inicio</text><text x="298" y="899" font-size="11"  fill="#222">fin</text><text x="298" y="914" font-size="11"  fill="#222">activa</text></g><g><rect x="290" y="947" width="215" height="75" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="290" y="947" width="215" height="22" rx="5" fill="#e4002b"/><text x="298" y="962" fill="#fff" font-size="12" font-weight="700">promocion_producto</text><text x="298" y="985" font-size="11" font-weight="700" fill="#222">🔑 promocion (FK)</text><text x="298" y="1000" font-size="11" font-weight="700" fill="#222">🔑 sucursal</text><text x="298" y="1015" font-size="11" font-weight="700" fill="#222">🔑 sku</text></g><g><rect x="560" y="60" width="215" height="60" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="560" y="60" width="215" height="22" rx="5" fill="#44546a"/><text x="568" y="75" fill="#fff" font-size="12" font-weight="700">grupo_extra</text><text x="568" y="98" font-size="11" font-weight="700" fill="#222">🔑 codigo</text><text x="568" y="113" font-size="11"  fill="#222">nombre</text></g><g><rect x="560" y="146" width="215" height="90" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="560" y="146" width="215" height="22" rx="5" fill="#44546a"/><text x="568" y="161" fill="#fff" font-size="12" font-weight="700">extra</text><text x="568" y="184" font-size="11" font-weight="700" fill="#222">🔑 codigo</text><text x="568" y="199" font-size="11"  fill="#222">grupo (FK)</text><text x="568" y="214" font-size="11"  fill="#222">nombre</text><text x="568" y="229" font-size="11"  fill="#222">pvp_adicional</text></g><g><rect x="560" y="262" width="215" height="60" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="560" y="262" width="215" height="22" rx="5" fill="#44546a"/><text x="568" y="277" fill="#fff" font-size="12" font-weight="700">producto_extra</text><text x="568" y="300" font-size="11" font-weight="700" fill="#222">🔑 sku (FK)</text><text x="568" y="315" font-size="11" font-weight="700" fill="#222">🔑 extra (FK)</text></g><g><rect x="560" y="348" width="215" height="120" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="560" y="348" width="215" height="22" rx="5" fill="#44546a"/><text x="568" y="363" fill="#fff" font-size="12" font-weight="700">detalle</text><text x="568" y="386" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="568" y="401" font-size="11"  fill="#222">pedido (FK)</text><text x="568" y="416" font-size="11"  fill="#222">sku (FK)</text><text x="568" y="431" font-size="11"  fill="#222">cantidad</text><text x="568" y="446" font-size="11"  fill="#222">pvp_unitario</text><text x="568" y="461" font-size="11"  fill="#222">descuento</text></g><g><rect x="560" y="494" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="560" y="494" width="215" height="22" rx="5" fill="#44546a"/><text x="568" y="509" fill="#fff" font-size="12" font-weight="700">detalle_extra</text><text x="568" y="532" font-size="11" font-weight="700" fill="#222">🔑 detalle (FK)</text><text x="568" y="547" font-size="11" font-weight="700" fill="#222">🔑 extra (FK)</text><text x="568" y="562" font-size="11"  fill="#222">unidades_por_producto</text></g><g><rect x="560" y="595" width="215" height="120" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="560" y="595" width="215" height="22" rx="5" fill="#e4002b"/><text x="568" y="610" fill="#fff" font-size="12" font-weight="700">socio</text><text x="568" y="633" font-size="11" font-weight="700" fill="#222">🔑 celular</text><text x="568" y="648" font-size="11"  fill="#222">nombre</text><text x="568" y="663" font-size="11"  fill="#222">cliente (FK)</text><text x="568" y="678" font-size="11"  fill="#222">acumulados</text><text x="568" y="693" font-size="11"  fill="#222">canjeados</text><text x="568" y="708" font-size="11"  fill="#222">saldo</text></g><g><rect x="560" y="741" width="215" height="135" rx="5" fill="#fff" stroke="#e4002b" stroke-width="1.4"/><rect x="560" y="741" width="215" height="22" rx="5" fill="#e4002b"/><text x="568" y="756" fill="#fff" font-size="12" font-weight="700">movimiento_puntos</text><text x="568" y="779" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="568" y="794" font-size="11"  fill="#222">celular (FK)</text><text x="568" y="809" font-size="11"  fill="#222">pedido</text><text x="568" y="824" font-size="11"  fill="#222">sucursal</text><text x="568" y="839" font-size="11"  fill="#222">tipo</text><text x="568" y="854" font-size="11"  fill="#222">puntos</text><text x="568" y="869" font-size="11"  fill="#222">motivo</text></g><g><rect x="830" y="60" width="215" height="135" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="60" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="75" fill="#fff" font-size="12" font-weight="700">pedido</text><text x="838" y="98" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="838" y="113" font-size="11"  fill="#222">sucursal</text><text x="838" y="128" font-size="11"  fill="#222">kiosco (FK)</text><text x="838" y="143" font-size="11"  fill="#222">estado</text><text x="838" y="158" font-size="11"  fill="#222">modalidad</text><text x="838" y="173" font-size="11"  fill="#222">cliente (FK)</text><text x="838" y="188" font-size="11"  fill="#222">donacion</text></g><g><rect x="830" y="221" width="215" height="105" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="221" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="236" fill="#fff" font-size="12" font-weight="700">ticket</text><text x="838" y="259" font-size="11" font-weight="700" fill="#222">🔑 pedido (FK)</text><text x="838" y="274" font-size="11"  fill="#222">sucursal (FK)</text><text x="838" y="289" font-size="11"  fill="#222">dia</text><text x="838" y="304" font-size="11"  fill="#222">turno</text><text x="838" y="319" font-size="11"  fill="#222">codigo_retiro</text></g><g><rect x="830" y="352" width="215" height="105" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="352" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="367" fill="#fff" font-size="12" font-weight="700">factura</text><text x="838" y="390" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="838" y="405" font-size="11"  fill="#222">ticket (FK)</text><text x="838" y="420" font-size="11"  fill="#222">numero</text><text x="838" y="435" font-size="11"  fill="#222">clave_acceso</text><text x="838" y="450" font-size="11"  fill="#222">total_cobrado</text></g><g><rect x="830" y="483" width="215" height="105" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="483" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="498" fill="#fff" font-size="12" font-weight="700">pago</text><text x="838" y="521" font-size="11" font-weight="700" fill="#222">🔑 id</text><text x="838" y="536" font-size="11"  fill="#222">pedido (FK)</text><text x="838" y="551" font-size="11"  fill="#222">metodo (FK)</text><text x="838" y="566" font-size="11"  fill="#222">estado</text><text x="838" y="581" font-size="11"  fill="#222">monto</text></g><g><rect x="830" y="614" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="614" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="629" fill="#fff" font-size="12" font-weight="700">metodo_pago</text><text x="838" y="652" font-size="11" font-weight="700" fill="#222">🔑 codigo</text><text x="838" y="667" font-size="11"  fill="#222">nombre</text><text x="838" y="682" font-size="11"  fill="#222">activo</text></g><g><rect x="830" y="715" width="215" height="60" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="715" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="730" fill="#fff" font-size="12" font-weight="700">acceso_pedido</text><text x="838" y="753" font-size="11" font-weight="700" fill="#222">🔑 pedido (FK)</text><text x="838" y="768" font-size="11"  fill="#222">token_hash</text></g><g><rect x="830" y="801" width="215" height="90" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="801" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="816" fill="#fff" font-size="12" font-weight="700">cliente</text><text x="838" y="839" font-size="11" font-weight="700" fill="#222">🔑 documento</text><text x="838" y="854" font-size="11"  fill="#222">tipo</text><text x="838" y="869" font-size="11"  fill="#222">nombre</text><text x="838" y="884" font-size="11"  fill="#222">email</text></g><g><rect x="830" y="917" width="215" height="75" rx="5" fill="#fff" stroke="#44546a" stroke-width="1.4"/><rect x="830" y="917" width="215" height="22" rx="5" fill="#44546a"/><text x="838" y="932" fill="#fff" font-size="12" font-weight="700">receptor_pedido</text><text x="838" y="955" font-size="11" font-weight="700" fill="#222">🔑 pedido (FK)</text><text x="838" y="970" font-size="11"  fill="#222">documento (FK)</text><text x="838" y="985" font-size="11"  fill="#222">nombre</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="4488" height="2304" viewBox="0 0 4488 2304" font-family="'Segoe UI','Open Sans',Arial,sans-serif">
+<defs>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#d3d6dc"/></pattern>
+  <filter id="sh" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1b1f2a" flood-opacity="0.16"/></filter>
+  <filter id="sh2" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="2" dy="5" stdDeviation="5" flood-color="#6b5a00" flood-opacity="0.28"/></filter>
+  </defs>
+<rect width="4488" height="2304" fill="#f6f7f9"/><rect width="4488" height="2304" fill="url(#dots)"/>
+<rect x="60" y="348" width="790" height="778" rx="18" fill="#2f6fed" fill-opacity="0.07" stroke="#2f6fed" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(78,364)"><rect width="278" height="34" rx="17" fill="#2f6fed"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Organización y kioscos</text></g>
+<rect x="60" y="1138" width="795" height="538" rx="18" fill="#8e5bd6" fill-opacity="0.07" stroke="#8e5bd6" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(78,1154)"><rect width="256" height="34" rx="17" fill="#8e5bd6"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Personal y seguridad</text></g>
+<rect x="910" y="348" width="792" height="1256" rx="18" fill="#e08a00" fill-opacity="0.07" stroke="#e08a00" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(928,364)"><rect width="124" height="34" rx="17" fill="#e08a00"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Catálogo</text></g>
+<rect x="910" y="1658" width="1249" height="546" rx="18" fill="#10a58a" fill-opacity="0.07" stroke="#10a58a" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(928,1674)"><rect width="300" height="34" rx="17" fill="#10a58a"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Inventario y promociones</text></g>
+<rect x="1920" y="348" width="1215" height="934" rx="18" fill="#e4002b" fill-opacity="0.07" stroke="#e4002b" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(1938,364)"><rect width="212" height="34" rx="17" fill="#e4002b"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Pedido y cliente</text></g>
+<rect x="3260" y="348" width="1128" height="994" rx="18" fill="#d63384" fill-opacity="0.07" stroke="#d63384" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(3278,364)"><rect width="234" height="34" rx="17" fill="#d63384"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Pago y facturación</text></g>
+<rect x="2360" y="1368" width="793" height="358" rx="18" fill="#2e9e4f" fill-opacity="0.07" stroke="#2e9e4f" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 0"/>
+<g transform="translate(2378,1384)"><rect width="201" height="34" rx="17" fill="#2e9e4f"/><text x="18" y="23" font-size="17" font-weight="700" fill="#fff">Socios y puntos</text></g>
+<path d="M454.0 851.0 L480.0 850.0 L540.0 850.0 L540.0 860.0 L560.0 860.7" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="464.30007672312274" y1="858.6097581760384" x2="463.6851467695035" y2="842.6215793819374" stroke="#3b4252" stroke-width="2.4"/><line x1="472.29416612017326" y1="858.3022931992289" x2="471.679236166554" y2="842.3141144051278" stroke="#3b4252" stroke-width="2.4"/><text x="494.43164445046705" y="865.4538092115275" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="543.7423628464724" y1="868.1291886387777" x2="560" y2="860.6666666666666" stroke="#3b4252" stroke-width="2"/><line x1="544.0088814883335" y1="860.1336293829445" x2="560" y2="860.6666666666666" stroke="#3b4252" stroke-width="2"/><line x1="544.2754001301946" y1="852.1380701271113" x2="560" y2="860.6666666666666" stroke="#3b4252" stroke-width="2"/><circle cx="535.0138773255211" cy="859.8337959108508" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="518.4230918696671" y="851.2741049131461" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M685.0 740.0 L690.0 720.0 L690.0 670.0 L685.0 644.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="695.1864962515259" y1="732.2388599988374" x2="679.6642162492006" y2="728.3582899982559" stroke="#3b4252" stroke-width="2.4"/><line x1="697.1267812518166" y1="724.4777199976747" x2="681.6045012494914" y2="720.5971499970933" stroke="#3b4252" stroke-width="2.4"/><text x="706.3431350031973" y="708.1047274946227" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="695.8776098742471" y1="658.2013240024894" x2="685" y2="644" stroke="#3b4252" stroke-width="2"/><line x1="688.0215582984019" y1="659.7121031516904" x2="685" y2="644" stroke="#3b4252" stroke-width="2"/><line x1="680.1655067225568" y1="661.2228823008913" x2="685" y2="644" stroke="#3b4252" stroke-width="2"/><circle cx="689.7211848412531" cy="668.5501611745162" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="681.1475131695374" y="691.5104394969886" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M685.0 1010.0 L690.0 1030.0 L690.0 1210.0 L687.5 1230.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="679.6642162492006" y1="1021.6417100017441" x2="695.1864962515259" y2="1017.7611400011626" stroke="#3b4252" stroke-width="2.4"/><line x1="681.6045012494914" y1="1029.4028500029067" x2="697.1267812518166" y2="1025.5222800023253" stroke="#3b4252" stroke-width="2.4"/><text x="683.0597149997094" y="1055.7161275062494" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="681.546332739718" y1="1213.1312760958676" x2="687.5" y2="1230" stroke="#3b4252" stroke-width="2"/><line x1="689.4845557534273" y1="1214.1235539725812" x2="687.5" y2="1230" stroke="#3b4252" stroke-width="2"/><line x1="697.4227787671367" y1="1215.1158318492949" x2="687.5" y2="1230" stroke="#3b4252" stroke-width="2"/><circle cx="690.6008683647302" cy="1205.1930530821583" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="704.6167933733108" y="1193.8127459930963" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M560.0 929.3 L540.0 930.0 L480.0 930.0 L480.0 1050.0 L370.0 1050.0 L350.0 1048.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="549.7390322883473" y1="921.6709223798265" x2="550.2720695720695" y2="937.6620408914929" stroke="#3b4252" stroke-width="2.4"/><line x1="541.7434730325141" y1="921.9374410216876" x2="542.2765103162363" y2="937.928559533354" stroke="#3b4252" stroke-width="2.4"/><text x="519.6224257580421" y="922.672587658889" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="366.7166247955278" y1="1041.6317619826561" x2="350" y2="1048" stroke="#3b4252" stroke-width="2"/><line x1="365.9205950433598" y1="1049.592059504336" x2="350" y2="1048" stroke="#3b4252" stroke-width="2"/><line x1="365.1245652911918" y1="1057.552357026016" x2="350" y2="1048" stroke="#3b4252" stroke-width="2"/><circle cx="374.87592975524973" cy="1050.4875929755249" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="390.59751736056756" y="1068.1196024814017" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M560.0 562.0 L540.0 560.0 L390.0 560.0 L390.0 540.0 L364.0 537.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="550.8456578500682" y1="553.0446652881101" x2="549.2535983457321" y2="568.9652603314698" stroke="#3b4252" stroke-width="2.4"/><line x1="542.8853603283882" y1="552.2486355359422" x2="541.2933008240522" y2="568.1692305793019" stroke="#3b4252" stroke-width="2.4"/><text x="521.3925570198523" y="550.0794049566402" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="373.0170964948303" y1="546.0935125668203" x2="374.85108222259237" y2="530.1989695928822" stroke="#3b4252" stroke-width="2.4"/><circle cx="384.8615876532938" cy="539.4071062676877" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="402.36086813902364" y="557.5058715498589" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<path d="M810.0 895.0 L830.0 900.0 L1350.0 900.0 L1350.0 1100.0 L1380.0 1100.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="817.7611400011626" y1="905.1864962515259" x2="821.6417100017441" y2="889.6642162492006" stroke="#3b4252" stroke-width="2.4"/><line x1="825.5222800023253" y1="907.1267812518166" x2="829.4028500029067" y2="891.6045012494914" stroke="#3b4252" stroke-width="2.4"/><text x="845.8952725053773" y="920.3431350031973" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1364" y1="1108" x2="1380" y2="1100" stroke="#3b4252" stroke-width="2"/><line x1="1364" y1="1100" x2="1380" y2="1100" stroke="#3b4252" stroke-width="2"/><line x1="1364" y1="1092" x2="1380" y2="1100" stroke="#3b4252" stroke-width="2"/><circle cx="1355" cy="1100" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1338" y="1092" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1505.0 902.0 L1510.0 930.0 L1510.0 980.0 L1505.0 1000.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1498.8824857807688" y1="913.2506008629541" x2="1514.6333269889044" y2="910.4379506472155" stroke="#3b4252" stroke-width="2.4"/><line x1="1500.288810888638" y1="921.1260214670219" x2="1516.0396520967736" y2="918.3133712512833" stroke="#3b4252" stroke-width="2.4"/><text x="1500.2184946332445" y="947.4865906821432" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1501.1194299994188" y1="982.537434997384" x2="1505" y2="1000" stroke="#3b4252" stroke-width="2"/><line x1="1508.8805700005814" y1="984.4777199976747" x2="1505" y2="1000" stroke="#3b4252" stroke-width="2"/><line x1="1516.641710001744" y1="986.4180049979655" x2="1505" y2="1000" stroke="#3b4252" stroke-width="2"/><circle cx="1511.0633906259084" cy="975.7464374963668" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1526.82820625327" y="966.164442494332" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M810.0 562.0 L830.0 560.0 L920.0 560.0 L920.0 690.0 L2370.0 690.0 L2370.0 850.0 L2380.0 850.0 L2400.0 848.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="820.7464016542679" y1="568.9652603314698" x2="819.1543421499318" y2="553.0446652881101" stroke="#3b4252" stroke-width="2.4"/><line x1="828.7066991759478" y1="568.1692305793019" x2="827.1146396716118" y2="552.2486355359422" stroke="#3b4252" stroke-width="2.4"/><text x="850.9955322366516" y="573.9602975216799" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2384.8754347088084" y1="857.5523570260159" x2="2400" y2="848" stroke="#3b4252" stroke-width="2"/><line x1="2384.0794049566402" y1="849.592059504336" x2="2400" y2="848" stroke="#3b4252" stroke-width="2"/><line x1="2383.283375204472" y1="841.6317619826561" x2="2400" y2="848" stroke="#3b4252" stroke-width="2"/><circle cx="2375.1240702447503" cy="850.487592975525" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2357.0143933829286" y="844.2387099163622" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2491.3 622.0 L2490.0 650.0 L2490.0 690.0 L2530.0 690.0 L2530.0 700.0 L2525.0 720.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2482.8667367373832" y1="631.6081601819207" x2="2498.8486269409746" y2="632.369202572568" stroke="#3b4252" stroke-width="2.4"/><line x1="2482.4862155420597" y1="639.5991052837162" x2="2498.468105745651" y2="640.3601476743636" stroke="#3b4252" stroke-width="2.4"/><text x="2477.444309704022" y="665.383943715992" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2521.1194299994186" y1="702.537434997384" x2="2525" y2="720" stroke="#3b4252" stroke-width="2"/><line x1="2528.8805700005814" y1="704.4777199976747" x2="2525" y2="720" stroke="#3b4252" stroke-width="2"/><line x1="2536.6417100017443" y1="706.4180049979655" x2="2525" y2="720" stroke="#3b4252" stroke-width="2"/><circle cx="2531.063390625908" cy="695.7464374963668" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2546.82820625327" y="686.164442494332" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2400.0 924.0 L2380.0 920.0 L2240.0 920.0 L2240.0 850.0 L2230.0 850.0 L2210.0 853.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2391.7631223241965" y1="914.1941932430908" x2="2388.6252641619853" y2="929.8834840541455" stroke="#3b4252" stroke-width="2.4"/><line x1="2383.918476918669" y1="912.6252641619853" x2="2380.780618756458" y2="928.31455497304" stroke="#3b4252" stroke-width="2.4"/><text x="2363.1301665940214" y="908.3883864861816" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2224.636258022451" y1="842.7150619301698" x2="2210" y2="853" stroke="#3b4252" stroke-width="2"/><line x1="2225.822981645893" y1="850.6265527531161" x2="2210" y2="853" stroke="#3b4252" stroke-width="2"/><line x1="2227.009705269335" y1="858.5380435760625" x2="2210" y2="853" stroke="#3b4252" stroke-width="2"/><line x1="2234.921196092281" y1="857.3513199526204" x2="2232.547748845397" y2="841.5283383067277" stroke="#3b4252" stroke-width="2.4"/><text x="2253.3154122556316" y="862.6369372113493" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1..N</text>
+<path d="M1630.0 831.0 L1650.0 830.0 L1930.0 830.0 L1930.0 850.0 L1940.0 850.0 L1960.0 853.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1640.3870243243296" y1="838.4906425415838" x2="1639.5880224532275" y2="822.5106051195382" stroke="#3b4252" stroke-width="2.4"/><line x1="1648.3770430353522" y1="838.0911416060327" x2="1647.5780411642502" y2="822.1111041839871" stroke="#3b4252" stroke-width="2.4"/><text x="1670.5493449584405" y="844.9875233887784" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1942.9902947306653" y1="858.5380435760625" x2="1960" y2="853" stroke="#3b4252" stroke-width="2"/><line x1="1944.1770183541073" y1="850.6265527531161" x2="1960" y2="853" stroke="#3b4252" stroke-width="2"/><line x1="1945.3637419775494" y1="842.7150619301698" x2="1960" y2="853" stroke="#3b4252" stroke-width="2"/><circle cx="1935.2765911782926" cy="849.2914886767439" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1920.2447586146943" y="838.9024647425101" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2085.0 946.0 L2090.0 970.0 L2090.0 1040.0 L2085.0 1060.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2079.2076991832196" y1="957.4214382302721" x2="2094.871385899021" y2="954.15817016448" stroke="#3b4252" stroke-width="2.4"/><line x1="2080.8393332161154" y1="965.253281588173" x2="2096.5030199319167" y2="961.9900135223809" stroke="#3b4252" stroke-width="2.4"/><text x="2081.4104051276286" y="991.6066678388482" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2081.1194299994186" y1="1042.537434997384" x2="2085" y2="1060" stroke="#3b4252" stroke-width="2"/><line x1="2088.8805700005814" y1="1044.4777199976747" x2="2085" y2="1060" stroke="#3b4252" stroke-width="2"/><line x1="2096.6417100017443" y1="1046.4180049979655" x2="2085" y2="1060" stroke="#3b4252" stroke-width="2"/><circle cx="2091.063390625908" cy="1035.7464374963668" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2106.82820625327" y="1026.164442494332" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1200.0 792.0 L1220.0 790.0 L1340.0 790.0 L1340.0 1190.0 L1930.0 1190.0 L1930.0 1170.0 L1940.0 1170.0 L1960.0 1171.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1210.7464016542679" y1="798.9652603314698" x2="1209.154342149932" y2="783.0446652881101" stroke="#3b4252" stroke-width="2.4"/><line x1="1218.7066991759477" y1="798.1692305793019" x2="1217.114639671612" y2="782.2486355359422" stroke="#3b4252" stroke-width="2.4"/><text x="1240.9955322366516" y="803.9602975216799" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1943.6204616424034" y1="1178.1910168399204" x2="1960" y2="1171" stroke="#3b4252" stroke-width="2"/><line x1="1944.0199625779544" y1="1170.2009981288977" x2="1960" y2="1171" stroke="#3b4252" stroke-width="2"/><line x1="1944.4194635135054" y1="1162.210979417875" x2="1960" y2="1171" stroke="#3b4252" stroke-width="2"/><circle cx="1935.0311915280538" cy="1169.7515595764028" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1918.6516531704572" y="1160.9175920218224" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1200.0 540.0 L1350.0 540.0 L1350.0 520.0 L1360.0 520.0 L1380.0 518.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1210" y1="548" x2="1210" y2="532" stroke="#3b4252" stroke-width="2.4"/><line x1="1218" y1="548" x2="1218" y2="532" stroke="#3b4252" stroke-width="2.4"/><text x="1240" y="556" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1364.8754347088081" y1="527.5523570260159" x2="1380" y2="518" stroke="#3b4252" stroke-width="2"/><line x1="1364.0794049566402" y1="519.592059504336" x2="1380" y2="518" stroke="#3b4252" stroke-width="2"/><line x1="1363.2833752044723" y1="511.6317619826561" x2="1380" y2="518" stroke="#3b4252" stroke-width="2"/><circle cx="1355.1240702447503" cy="520.487592975525" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1337.0143933829286" y="514.238709916362" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1505.0 720.0 L1510.0 700.0 L1510.0 580.0 L1520.0 580.0 L1521.0 556.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1515.186496251526" y1="712.2388599988374" x2="1499.6642162492008" y2="708.3582899982559" stroke="#3b4252" stroke-width="2.4"/><line x1="1517.1267812518165" y1="704.4777199976747" x2="1501.6045012494912" y2="700.5971499970933" stroke="#3b4252" stroke-width="2.4"/><text x="1526.3431350031974" y="688.1047274946227" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1528.3269758693439" y1="572.319173527175" x2="1521" y2="556" stroke="#3b4252" stroke-width="2"/><line x1="1520.3339112846052" y1="571.9861291694776" x2="1521" y2="556" stroke="#3b4252" stroke-width="2"/><line x1="1512.3408466998665" y1="571.6530848117802" x2="1521" y2="556" stroke="#3b4252" stroke-width="2"/><circle cx="1519.9592363821955" cy="580.9783268273088" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1507.2619202449803" y="601.4640225333327" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1380.0 831.0 L1360.0 830.0 L1350.0 830.0 L1350.0 780.0 L1220.0 780.0 L1200.0 782.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1370.4119775467725" y1="822.5106051195382" x2="1369.6129756756704" y2="838.4906425415838" stroke="#3b4252" stroke-width="2.4"/><line x1="1362.4219588357498" y1="822.1111041839871" x2="1361.6229569646478" y2="838.0911416060327" stroke="#3b4252" stroke-width="2.4"/><text x="1340.6491578482128" y="821.0174672557101" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1215.1245652911919" y1="772.4476429739841" x2="1200" y2="782" stroke="#3b4252" stroke-width="2"/><line x1="1215.9205950433598" y1="780.407940495664" x2="1200" y2="782" stroke="#3b4252" stroke-width="2"/><line x1="1216.7166247955277" y1="788.3682380173439" x2="1200" y2="782" stroke="#3b4252" stroke-width="2"/><circle cx="1224.8759297552497" cy="779.512407024475" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1242.9856066170714" y="793.7612900836378" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1075.0 1250.0 L1080.0 1230.0 L1080.0 840.0 L1075.0 814.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1085.186496251526" y1="1242.2388599988374" x2="1069.6642162492008" y2="1238.358289998256" stroke="#3b4252" stroke-width="2.4"/><line x1="1087.1267812518165" y1="1234.4777199976747" x2="1071.6045012494912" y2="1230.5971499970933" stroke="#3b4252" stroke-width="2.4"/><text x="1096.3431350031974" y="1218.1047274946227" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1085.8776098742471" y1="828.2013240024894" x2="1075" y2="814" stroke="#3b4252" stroke-width="2"/><line x1="1078.021558298402" y1="829.7121031516904" x2="1075" y2="814" stroke="#3b4252" stroke-width="2"/><line x1="1070.1655067225568" y1="831.2228823008913" x2="1075" y2="814" stroke="#3b4252" stroke-width="2"/><circle cx="1079.721184841253" cy="838.5501611745162" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1071.1475131695377" y="861.5104394969886" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1075.0 1470.0 L1080.0 1450.0 L1080.0 1430.0 L1075.0 1410.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1085.186496251526" y1="1462.2388599988374" x2="1069.6642162492008" y2="1458.358289998256" stroke="#3b4252" stroke-width="2.4"/><line x1="1087.1267812518165" y1="1454.4777199976747" x2="1071.6045012494912" y2="1450.5971499970933" stroke="#3b4252" stroke-width="2.4"/><text x="1096.3431350031974" y="1438.1047274946227" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1086.641710001744" y1="1423.5819950020345" x2="1075" y2="1410" stroke="#3b4252" stroke-width="2"/><line x1="1078.8805700005814" y1="1425.5222800023253" x2="1075" y2="1410" stroke="#3b4252" stroke-width="2"/><line x1="1071.1194299994188" y1="1427.462565002616" x2="1075" y2="1410" stroke="#3b4252" stroke-width="2"/><circle cx="1081.0633906259084" cy="1434.2535625036332" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1073.544786249782" y="1457.65641250654" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2650.0 954.4 L2670.0 950.0 L3270.0 950.0 L3270.0 1120.0 L3280.0 1120.0 L3300.0 1121.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2661.485338928452" y1="960.0645379068895" x2="2658.04755040565" y2="944.438226439608" stroke="#3b4252" stroke-width="2.4"/><line x1="2669.2984946620927" y1="958.3456436454886" x2="2665.8607061392904" y2="942.7193321782071" stroke="#3b4252" stroke-width="2.4"/><text x="2691.644120060305" y="961.5252622934563" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="3283.6204616424034" y1="1128.1910168399204" x2="3300" y2="1121" stroke="#3b4252" stroke-width="2"/><line x1="3284.0199625779546" y1="1120.2009981288977" x2="3300" y2="1121" stroke="#3b4252" stroke-width="2"/><line x1="3284.419463513506" y1="1112.210979417875" x2="3300" y2="1121" stroke="#3b4252" stroke-width="2"/><circle cx="3275.031191528054" cy="1119.7515595764028" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="3258.6516531704574" y="1110.9175920218224" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M3660.0 1078.0 L3640.0 1080.0 L3580.0 1080.0 L3580.0 1120.0 L3570.0 1120.0 L3550.0 1121.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="3649.253598345732" y1="1071.0347396685302" x2="3650.845657850068" y2="1086.95533471189" stroke="#3b4252" stroke-width="2.4"/><line x1="3641.293300824052" y1="1071.830769420698" x2="3642.8853603283883" y2="1087.7513644640578" stroke="#3b4252" stroke-width="2.4"/><text x="3619.0044677633487" y="1074.0397024783201" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="3565.580536486494" y1="1112.210979417875" x2="3550" y2="1121" stroke="#3b4252" stroke-width="2"/><line x1="3565.9800374220454" y1="1120.2009981288977" x2="3550" y2="1121" stroke="#3b4252" stroke-width="2"/><line x1="3566.3795383575966" y1="1128.1910168399204" x2="3550" y2="1121" stroke="#3b4252" stroke-width="2"/><circle cx="3574.968808471946" cy="1119.7515595764028" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="3592.5468496361964" y="1134.8876481548907" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2650.0 863.2 L2670.0 860.0 L2810.0 860.0 L2810.0 670.0 L3270.0 670.0 L3270.0 570.0 L3280.0 570.0 L3300.0 573.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2661.1383303280204" y1="869.519620044267" x2="2658.6104823103137" y2="853.7205699335996" stroke="#3b4252" stroke-width="2.4"/><line x1="2669.037855383354" y1="868.2556960354136" x2="2666.510007365647" y2="852.4566459247462" stroke="#3b4252" stroke-width="2.4"/><text x="2691.3935112899485" y="872.7296675387335" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="3291.297360094759" y1="563.6051046477512" x2="3288.923912847875" y2="579.4280862936439" stroke="#3b4252" stroke-width="2.4"/><circle cx="3279.232336589766" cy="569.8848504884648" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="3262.222631320431" y="559.1991456483706" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<path d="M3550.0 573.0 L3570.0 570.0 L3610.0 570.0 L3610.0 660.0 L3620.0 660.0 L3640.0 661.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="3561.076087152125" y1="579.4280862936439" x2="3558.702639905241" y2="563.6051046477512" stroke="#3b4252" stroke-width="2.4"/><line x1="3568.9875779750714" y1="578.241362670202" x2="3566.6141307281873" y2="562.4183810243093" stroke="#3b4252" stroke-width="2.4"/><text x="3591.337539549895" y="582.9336181172098" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="3630.411977546773" y1="652.5106051195382" x2="3629.6129756756704" y2="668.4906425415838" stroke="#3b4252" stroke-width="2.4"/><circle cx="3619.0262008835653" cy="659.9513100441783" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="3600.6491578482132" y="651.0174672557101" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<path d="M2650.0 817.6 L2670.0 820.0 L2800.0 820.0 L2800.0 590.0 L2820.0 590.0 L2840.0 585.3" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2658.975606619922" y1="826.7344669140797" x2="2660.8819301498165" y2="810.848437498289" stroke="#3b4252" stroke-width="2.4"/><line x1="2666.918621327817" y1="827.6876286790272" x2="2668.8249448577117" y2="811.8015992632364" stroke="#3b4252" stroke-width="2.4"/><text x="2688.2853308920558" y="838.2803308865803" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2828.443750977731" y1="579.8148998114632" x2="2832.0794248274333" y2="595.3963591673319" stroke="#3b4252" stroke-width="2.4"/><circle cx="2819.5493345954224" cy="590.1051552610681" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2798.319596223051" y="586.7364234406884" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<path d="M2650.0 551.0 L2670.0 550.0 L2820.0 550.0 L2820.0 540.0 L2840.0 538.7" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2660.3870243243296" y1="558.4906425415838" x2="2659.588022453227" y2="542.5106051195382" stroke="#3b4252" stroke-width="2.4"/><line x1="2668.3770430353525" y1="558.0911416060327" x2="2667.57804116425" y2="542.1111041839871" stroke="#3b4252" stroke-width="2.4"/><text x="2690.5493449584405" y="564.9875233887784" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2824.5675895584845" y1="547.7132520979" x2="2840" y2="538.6666666666666" stroke="#3b4252" stroke-width="2"/><line x1="2824.035437474294" y1="539.7309708350471" x2="2840" y2="538.6666666666666" stroke="#3b4252" stroke-width="2"/><line x1="2823.503285390104" y1="531.7486895721942" x2="2840" y2="538.6666666666666" stroke="#3b4252" stroke-width="2"/><circle cx="2815.0553710535846" cy="540.329641929761" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2797.294795243737" y="533.4870432143858" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2650.0 908.8 L2670.0 910.0 L2800.0 910.0 L2800.0 830.0 L2820.0 830.0 L2840.0 827.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2659.502910128834" y1="917.3845616710057" x2="2660.461186780481" y2="901.4132841435533" stroke="#3b4252" stroke-width="2.4"/><line x1="2667.4885488925606" y1="917.8636999968293" x2="2668.4468255442075" y2="901.8924224693768" stroke="#3b4252" stroke-width="2.4"/><text x="2689.2094863298958" y="927.1741497747073" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2828.923912847875" y1="820.5719137063561" x2="2831.297360094759" y2="836.3948953522488" stroke="#3b4252" stroke-width="2.4"/><circle cx="2819.232336589766" cy="830.1151495115352" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2798.662460450105" y="825.0663818827902" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<path d="M560.0 1358.0 L540.0 1360.0 L390.0 1360.0 L390.0 1320.0 L380.0 1320.0 L355.0 1319.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="549.2535983457321" y1="1351.0347396685302" x2="550.8456578500682" y2="1366.95533471189" stroke="#3b4252" stroke-width="2.4"/><line x1="541.2933008240522" y1="1351.830769420698" x2="542.8853603283882" y2="1367.7513644640578" stroke="#3b4252" stroke-width="2.4"/><text x="519.0044677633484" y="1354.0397024783201" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="371.30695964633964" y1="1311.6458809438077" x2="355" y2="1319" stroke="#3b4252" stroke-width="2"/><line x1="370.98721533954864" y1="1319.639488613582" x2="355" y2="1319" stroke="#3b4252" stroke-width="2"/><line x1="370.66747103275765" y1="1327.6330962833563" x2="355" y2="1319" stroke="#3b4252" stroke-width="2"/><circle cx="379.98002396804475" cy="1319.9992009587218" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="396.4868238061287" y="1336.6690691153142" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M560.0 1434.0 L540.0 1430.0 L390.0 1430.0 L390.0 1540.0 L380.0 1540.0 L355.0 1543.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="551.7631223241963" y1="1424.1941932430907" x2="548.6252641619853" y2="1439.8834840541456" stroke="#3b4252" stroke-width="2.4"/><line x1="543.918476918669" y1="1422.6252641619853" x2="540.780618756458" y2="1438.3145549730402" stroke="#3b4252" stroke-width="2.4"/><text x="523.1301665940215" y="1418.3883864861816" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="369.9328676508433" y1="1533.1506617622097" x2="355" y2="1543" stroke="#3b4252" stroke-width="2"/><line x1="370.88602941579074" y1="1541.093676470105" x2="355" y2="1543" stroke="#3b4252" stroke-width="2"/><line x1="371.83919118073817" y1="1549.0366911780004" x2="355" y2="1543" stroke="#3b4252" stroke-width="2"/><circle cx="379.82192096217307" cy="1540.0213694845393" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="398.13056986387187" y="1553.9104227958692" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1505.0 1160.0 L1510.0 1180.0 L1510.0 1730.0 L1505.0 1750.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1499.6642162492008" y1="1171.641710001744" x2="1515.186496251526" y2="1167.7611400011626" stroke="#3b4252" stroke-width="2.4"/><line x1="1501.6045012494912" y1="1179.4028500029067" x2="1517.1267812518165" y2="1175.5222800023253" stroke="#3b4252" stroke-width="2.4"/><text x="1503.0597149997093" y="1205.7161275062494" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1515.186496251526" y1="1742.2388599988374" x2="1499.6642162492008" y2="1738.358289998256" stroke="#3b4252" stroke-width="2.4"/><circle cx="1510.093248125763" cy="1729.627007496948" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1526.3431350031974" y="1718.1047274946227" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<path d="M1555.5 1160.0 L1560.0 1180.0 L1560.0 1720.0 L1920.0 1720.0 L1920.0 1730.0 L1921.0 1750.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1549.8902439024391" y1="1171.5121951219512" x2="1565.5" y2="1168" stroke="#3b4252" stroke-width="2.4"/><line x1="1551.6463414634147" y1="1179.3170731707316" x2="1567.2560975609756" y2="1175.8048780487804" stroke="#3b4252" stroke-width="2.4"/><text x="1552.5731707317073" y="1205.658536585366" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1912.210979417875" y1="1734.4194635135054" x2="1921" y2="1750" stroke="#3b4252" stroke-width="2"/><line x1="1920.2009981288977" y1="1734.0199625779544" x2="1921" y2="1750" stroke="#3b4252" stroke-width="2"/><line x1="1928.1910168399204" y1="1733.6204616424034" x2="1921" y2="1750" stroke="#3b4252" stroke-width="2"/><circle cx="1919.7515595764028" cy="1725.0311915280538" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1930.8876481548907" y="1711.4531503638038" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2474.5 1012.0 L2470.0 1040.0 L2470.0 1360.0 L2010.0 1360.0 L2010.0 1730.0 L2008.0 1750.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2465.0145760759488" y1="1020.603878949697" x2="2480.811862016376" y2="1023.142728475837" stroke="#3b4252" stroke-width="2.4"/><circle cx="2471.167759996941" cy="1032.7339377968108" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2456.3049117293294" y="1053.5890777064628" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<line x1="2001.6317619826561" y1="1733.2833752044723" x2="2008" y2="1750" stroke="#3b4252" stroke-width="2"/><line x1="2009.592059504336" y1="1734.0794049566402" x2="2008" y2="1750" stroke="#3b4252" stroke-width="2"/><line x1="2017.552357026016" y1="1734.8754347088081" x2="2008" y2="1750" stroke="#3b4252" stroke-width="2"/><circle cx="2010.4875929755249" cy="1725.1240702447503" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2024.1196024814017" y="1713.4024826394325" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M1075.0 1960.0 L1080.0 1940.0 L1080.0 1890.0 L1090.0 1890.0 L1091.0 1866.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1085.186496251526" y1="1952.2388599988374" x2="1069.6642162492008" y2="1948.358289998256" stroke="#3b4252" stroke-width="2.4"/><line x1="1087.1267812518165" y1="1944.4777199976747" x2="1071.6045012494912" y2="1940.5971499970933" stroke="#3b4252" stroke-width="2.4"/><text x="1096.3431350031974" y="1928.1047274946227" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1098.3269758693439" y1="1882.319173527175" x2="1091" y2="1866" stroke="#3b4252" stroke-width="2"/><line x1="1090.3339112846052" y1="1881.9861291694776" x2="1091" y2="1866" stroke="#3b4252" stroke-width="2"/><line x1="1082.3408466998665" y1="1881.6530848117802" x2="1091" y2="1866" stroke="#3b4252" stroke-width="2"/><line x1="1082.007802342169" y1="1889.646149396519" x2="1097.9939315116465" y2="1890.3122381119138" stroke="#3b4252" stroke-width="2.4"/><text x="1077.2619202449803" y="1911.4640225333326" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1..N</text>
+<path d="M1454.5 1160.0 L1450.0 1180.0 L1450.0 1720.0 L1090.0 1720.0 L1090.0 1730.0 L1091.0 1750.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="1444.5" y1="1168" x2="1460.1097560975609" y2="1171.5121951219512" stroke="#3b4252" stroke-width="2.4"/><line x1="1442.7439024390244" y1="1175.8048780487804" x2="1458.3536585365853" y2="1179.3170731707316" stroke="#3b4252" stroke-width="2.4"/><text x="1434.0121951219512" y="1200.390243902439" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="1082.210979417875" y1="1734.4194635135054" x2="1091" y2="1750" stroke="#3b4252" stroke-width="2"/><line x1="1090.2009981288977" y1="1734.0199625779544" x2="1091" y2="1750" stroke="#3b4252" stroke-width="2"/><line x1="1098.1910168399204" y1="1733.6204616424034" x2="1091" y2="1750" stroke="#3b4252" stroke-width="2"/><circle cx="1089.7515595764028" cy="1725.0311915280538" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="1100.8876481548907" y="1711.4531503638038" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2650.0 1593.0 L2670.0 1590.0 L2820.0 1590.0 L2840.0 1593.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2661.076087152125" y1="1599.4280862936441" x2="2658.702639905241" y2="1583.6051046477512" stroke="#3b4252" stroke-width="2.4"/><line x1="2668.9875779750714" y1="1598.241362670202" x2="2666.6141307281873" y2="1582.4183810243092" stroke="#3b4252" stroke-width="2.4"/><text x="2691.337539549895" y="1602.9336181172098" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">1</text>
+<line x1="2822.990294730665" y1="1598.5380435760626" x2="2840" y2="1593" stroke="#3b4252" stroke-width="2"/><line x1="2824.177018354107" y1="1590.6265527531161" x2="2840" y2="1593" stroke="#3b4252" stroke-width="2"/><line x1="2825.363741977549" y1="1582.7150619301697" x2="2840" y2="1593" stroke="#3b4252" stroke-width="2"/><circle cx="2815.2765911782926" cy="1589.291488676744" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2800.2447586146945" y="1578.9024647425101" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2575.5 1012.0 L2580.0 1040.0 L2580.0 1360.0 L2980.0 1360.0 L2980.0 1440.0 L2976.5 1460.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2569.188137983624" y1="1023.142728475837" x2="2584.9854239240512" y2="1020.603878949697" stroke="#3b4252" stroke-width="2.4"/><circle cx="2578.832240003059" cy="1032.7339377968108" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2569.99915936003" y="1057.397351995673" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<line x1="2971.37784157079" y1="1442.8604698714907" x2="2976.5" y2="1460" stroke="#3b4252" stroke-width="2"/><line x1="2979.258085308036" y1="1444.2395125255086" x2="2976.5" y2="1460" stroke="#3b4252" stroke-width="2"/><line x1="2987.1383290452814" y1="1445.6185551795265" x2="2976.5" y2="1460" stroke="#3b4252" stroke-width="2"/><circle cx="2980.809508293806" cy="1435.3742383211074" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2995.560339539463" y="1424.6972843604874" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2558.7 622.0 L2560.0 650.0 L2560.0 680.0 L2360.0 680.0 L2360.0 1430.0 L2490.0 1430.0 L2490.0 1440.0 L2491.3 1460.0" fill="none" stroke="#3b4252" stroke-width="2"  stroke-linejoin="round"/>
+<line x1="2551.1513730590254" y1="632.369202572568" x2="2567.1332632626168" y2="631.6081601819207" stroke="#3b4252" stroke-width="2.4"/><circle cx="2559.665534804391" cy="642.9762308922132" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2548.582854990592" y="666.525507301963" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<line x1="2482.2867479021" y1="1444.5675895584845" x2="2491.3333333333335" y2="1460" stroke="#3b4252" stroke-width="2"/><line x1="2490.269029164953" y1="1444.0354374742942" x2="2491.3333333333335" y2="1460" stroke="#3b4252" stroke-width="2"/><line x1="2498.2513104278055" y1="1443.5032853901039" x2="2491.3333333333335" y2="1460" stroke="#3b4252" stroke-width="2"/><circle cx="2489.6703580702388" cy="1435.0553710535848" r="5" fill="#f6f7f9" stroke="#3b4252" stroke-width="2"/><text x="2500.5129567856143" y="1421.294795243737" font-size="12" font-weight="700" fill="#3b4252" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<path d="M2525.0 1012.0 L2530.0 1040.0 L2530.0 1350.0 L2600.0 1350.0 L2600.0 1430.0 L2560.0 1430.0 L2560.0 1440.0 L2558.7 1460.0" fill="none" stroke="#7a8090" stroke-width="2" stroke-dasharray="7 5" stroke-linejoin="round"/>
+<line x1="2535.6880708198064" y1="1026.3445161002664" x2="2525" y2="1012" stroke="#7a8090" stroke-width="2"/><line x1="2527.8126502157384" y1="1027.7508412081356" x2="2525" y2="1012" stroke="#7a8090" stroke-width="2"/><line x1="2519.9372296116703" y1="1029.1571663160048" x2="2525" y2="1012" stroke="#7a8090" stroke-width="2"/><circle cx="2529.3947659620912" cy="1036.610689387712" r="5" fill="#f6f7f9" stroke="#7a8090" stroke-width="2"/><text x="2520.570075910212" y="1059.4554458331602" font-size="12" font-weight="700" fill="#7a8090" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..N</text>
+<line x1="2567.314138034757" y1="1450.5543005056243" x2="2551.3495755090516" y2="1449.4899963372436" stroke="#7a8090" stroke-width="2.4"/><circle cx="2560.063565887666" cy="1439.0465116850112" r="5" fill="#f6f7f9" stroke="#7a8090" stroke-width="2"/><text x="2573.300848981897" y="1424.886821812021" font-size="12" font-weight="700" fill="#7a8090" text-anchor="middle" paint-order="stroke" stroke="#f6f7f9" stroke-width="4">0..1</text>
+<g filter="url(#sh)"><rect x="100" y="740" width="354" height="182" rx="10" fill="#fff" stroke="#2f6fed" stroke-width="2"/></g>
+<path d="M100 780 V750 a10 10 0 0 1 10 -10 H444 a10 10 0 0 1 10 10 V780 Z" fill="#2f6fed"/>
+<text x="114" y="766" font-size="16" font-weight="700" fill="#fff">empresa</text>
+<rect x="108" y="788" width="20" height="14" rx="3" fill="#f5b700"/><text x="118" y="799" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="154" y="800" font-size="13" font-weight="700" fill="#1f2430">ruc</text>
+<text x="444" y="800" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<rect x="102" y="806" width="350" height="22" fill="#f4f5f8"/>
+<text x="154" y="822" font-size="13"  fill="#1f2430">razon_social</text>
+<text x="444" y="822" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="154" y="844" font-size="13"  fill="#1f2430">direccion_matriz</text>
+<text x="444" y="844" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="102" y="850" width="350" height="22" fill="#f4f5f8"/>
+<text x="154" y="866" font-size="13"  fill="#1f2430">obligado_contabilidad</text>
+<text x="444" y="866" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<text x="154" y="888" font-size="13"  fill="#1f2430">resolucion_especial</text>
+<text x="444" y="888" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="102" y="894" width="350" height="22" fill="#f4f5f8"/>
+<text x="154" y="910" font-size="13"  fill="#1f2430">resolucion_gran_contribuyente</text>
+<text x="444" y="910" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<g filter="url(#sh)"><rect x="560" y="740" width="250" height="270" rx="10" fill="#fff" stroke="#2f6fed" stroke-width="2"/></g>
+<path d="M560 780 V750 a10 10 0 0 1 10 -10 H800 a10 10 0 0 1 10 10 V780 Z" fill="#2f6fed"/>
+<text x="574" y="766" font-size="16" font-weight="700" fill="#fff">sucursal</text>
+<rect x="568" y="788" width="20" height="14" rx="3" fill="#f5b700"/><text x="578" y="799" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="614" y="800" font-size="13" font-weight="700" fill="#1f2430">codigo</text>
+<text x="800" y="800" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="562" y="806" width="246" height="22" fill="#f4f5f8"/>
+<text x="614" y="822" font-size="13"  fill="#1f2430">nodo</text>
+<text x="800" y="822" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<text x="614" y="844" font-size="13"  fill="#1f2430">unica</text>
+<text x="800" y="844" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<rect x="562" y="850" width="246" height="22" fill="#f4f5f8"/>
+<rect x="568" y="854" width="20" height="14" rx="3" fill="#5b6bff"/><text x="578" y="865" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="614" y="866" font-size="13"  fill="#1f2430">ruc</text>
+<text x="800" y="866" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<text x="614" y="888" font-size="13"  fill="#1f2430">nombre</text>
+<text x="800" y="888" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="562" y="894" width="246" height="22" fill="#f4f5f8"/>
+<text x="614" y="910" font-size="13"  fill="#1f2430">provincia</text>
+<text x="800" y="910" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="614" y="932" font-size="13"  fill="#1f2430">ciudad</text>
+<text x="800" y="932" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="562" y="938" width="246" height="22" fill="#f4f5f8"/>
+<text x="614" y="954" font-size="13"  fill="#1f2430">direccion</text>
+<text x="800" y="954" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="614" y="976" font-size="13"  fill="#1f2430">establecimiento</text>
+<text x="800" y="976" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="562" y="982" width="246" height="22" fill="#f4f5f8"/>
+<text x="614" y="998" font-size="13"  fill="#1f2430">moneda</text>
+<text x="800" y="998" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<g filter="url(#sh)"><rect x="560" y="440" width="250" height="204" rx="10" fill="#fff" stroke="#2f6fed" stroke-width="2"/></g>
+<path d="M560 480 V450 a10 10 0 0 1 10 -10 H800 a10 10 0 0 1 10 10 V480 Z" fill="#2f6fed"/>
+<text x="574" y="466" font-size="16" font-weight="700" fill="#fff">kiosco</text>
+<rect x="568" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="578" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="614" y="500" font-size="13" font-weight="700" fill="#1f2430">codigo</text>
+<text x="800" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="562" y="506" width="246" height="22" fill="#f4f5f8"/>
+<rect x="568" y="510" width="20" height="14" rx="3" fill="#5b6bff"/><text x="578" y="521" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="614" y="522" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="800" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<text x="614" y="544" font-size="13"  fill="#1f2430">punto_emision</text>
+<text x="800" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="562" y="550" width="246" height="22" fill="#f4f5f8"/>
+<rect x="568" y="554" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="578" y="565" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text>
+<text x="614" y="566" font-size="13"  fill="#1f2430">terminal_pago</text>
+<text x="800" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="614" y="588" font-size="13"  fill="#1f2430">comercio_pago</text>
+<text x="800" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="562" y="594" width="246" height="22" fill="#f4f5f8"/>
+<text x="614" y="610" font-size="13"  fill="#1f2430">version_app</text>
+<text x="800" y="610" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="614" y="632" font-size="13"  fill="#1f2430">activo</text>
+<text x="800" y="632" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="100" y="970" width="250" height="116" rx="10" fill="#fff" stroke="#2f6fed" stroke-width="2"/></g>
+<path d="M100 1010 V980 a10 10 0 0 1 10 -10 H340 a10 10 0 0 1 10 10 V1010 Z" fill="#2f6fed"/>
+<text x="114" y="996" font-size="16" font-weight="700" fill="#fff">contador_turno</text>
+<rect x="108" y="1018" width="20" height="14" rx="3" fill="#f5b700"/><text x="118" y="1029" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="131" y="1018" width="20" height="14" rx="3" fill="#5b6bff"/><text x="141" y="1029" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="154" y="1030" font-size="13" font-weight="700" fill="#1f2430">sucursal</text>
+<text x="340" y="1030" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="102" y="1036" width="246" height="22" fill="#f4f5f8"/>
+<rect x="108" y="1040" width="20" height="14" rx="3" fill="#f5b700"/><text x="118" y="1051" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="154" y="1052" font-size="13" font-weight="700" fill="#1f2430">dia</text>
+<text x="340" y="1052" font-size="11.5" fill="#7b8294" text-anchor="end">date</text>
+<text x="154" y="1074" font-size="13"  fill="#1f2430">ultimo</text>
+<text x="340" y="1074" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<g filter="url(#sh)"><rect x="100" y="470" width="264" height="94" rx="10" fill="#fff" stroke="#2f6fed" stroke-width="2"/></g>
+<path d="M100 510 V480 a10 10 0 0 1 10 -10 H354 a10 10 0 0 1 10 10 V510 Z" fill="#2f6fed"/>
+<text x="114" y="496" font-size="16" font-weight="700" fill="#fff">contador_factura</text>
+<rect x="108" y="518" width="20" height="14" rx="3" fill="#f5b700"/><text x="118" y="529" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="131" y="518" width="20" height="14" rx="3" fill="#5b6bff"/><text x="141" y="529" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="154" y="530" font-size="13" font-weight="700" fill="#1f2430">kiosco</text>
+<text x="354" y="530" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="102" y="536" width="260" height="22" fill="#f4f5f8"/>
+<text x="154" y="552" font-size="13"  fill="#1f2430">ultimo</text>
+<text x="354" y="552" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<g filter="url(#sh)"><rect x="560" y="1230" width="255" height="292" rx="10" fill="#fff" stroke="#8e5bd6" stroke-width="2"/></g>
+<path d="M560 1270 V1240 a10 10 0 0 1 10 -10 H805 a10 10 0 0 1 10 10 V1270 Z" fill="#8e5bd6"/>
+<text x="574" y="1256" font-size="16" font-weight="700" fill="#fff">cuenta_personal</text>
+<rect x="568" y="1278" width="20" height="14" rx="3" fill="#f5b700"/><text x="578" y="1289" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="614" y="1290" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="805" y="1290" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="562" y="1296" width="251" height="22" fill="#f4f5f8"/>
+<rect x="568" y="1300" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="578" y="1311" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text>
+<text x="614" y="1312" font-size="13"  fill="#1f2430">usuario</text>
+<text x="805" y="1312" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="614" y="1334" font-size="13"  fill="#1f2430">nombre</text>
+<text x="805" y="1334" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="562" y="1340" width="251" height="22" fill="#f4f5f8"/>
+<rect x="568" y="1344" width="20" height="14" rx="3" fill="#5b6bff"/><text x="578" y="1355" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="614" y="1356" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="805" y="1356" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<text x="614" y="1378" font-size="13"  fill="#1f2430">rol</text>
+<text x="805" y="1378" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="562" y="1384" width="251" height="22" fill="#f4f5f8"/>
+<text x="614" y="1400" font-size="13"  fill="#1f2430">clave_hash</text>
+<text x="805" y="1400" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(255)</text>
+<text x="614" y="1422" font-size="13"  fill="#1f2430">activa</text>
+<text x="805" y="1422" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<rect x="562" y="1428" width="251" height="22" fill="#f4f5f8"/>
+<text x="614" y="1444" font-size="13"  fill="#1f2430">intentos</text>
+<text x="805" y="1444" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<text x="614" y="1466" font-size="13"  fill="#1f2430">bloqueada_hasta</text>
+<text x="805" y="1466" font-size="11.5" fill="#7b8294" text-anchor="end">datetime2</text>
+<rect x="562" y="1472" width="251" height="22" fill="#f4f5f8"/>
+<text x="614" y="1488" font-size="13"  fill="#1f2430">creada</text>
+<text x="805" y="1488" font-size="11.5" fill="#7b8294" text-anchor="end">datetime2</text>
+<text x="614" y="1510" font-size="13"  fill="#1f2430">actualizacion_pendiente</text>
+<text x="805" y="1510" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="100" y="1230" width="255" height="138" rx="10" fill="#fff" stroke="#8e5bd6" stroke-width="2"/></g>
+<path d="M100 1270 V1240 a10 10 0 0 1 10 -10 H345 a10 10 0 0 1 10 10 V1270 Z" fill="#8e5bd6"/>
+<text x="114" y="1256" font-size="16" font-weight="700" fill="#fff">sesion_personal</text>
+<rect x="108" y="1278" width="20" height="14" rx="3" fill="#f5b700"/><text x="118" y="1289" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="154" y="1290" font-size="13" font-weight="700" fill="#1f2430">token_hash</text>
+<text x="345" y="1290" font-size="11.5" fill="#7b8294" text-anchor="end">binary(32)</text>
+<rect x="102" y="1296" width="251" height="22" fill="#f4f5f8"/>
+<rect x="108" y="1300" width="20" height="14" rx="3" fill="#5b6bff"/><text x="118" y="1311" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="154" y="1312" font-size="13"  fill="#1f2430">cuenta</text>
+<text x="345" y="1312" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<text x="154" y="1334" font-size="13"  fill="#1f2430">expira</text>
+<text x="345" y="1334" font-size="11.5" fill="#7b8294" text-anchor="end">datetime2</text>
+<rect x="102" y="1340" width="251" height="22" fill="#f4f5f8"/>
+<text x="154" y="1356" font-size="13"  fill="#1f2430">creada</text>
+<text x="345" y="1356" font-size="11.5" fill="#7b8294" text-anchor="end">datetime2</text>
+<g filter="url(#sh)"><rect x="100" y="1410" width="255" height="226" rx="10" fill="#fff" stroke="#8e5bd6" stroke-width="2"/></g>
+<path d="M100 1450 V1420 a10 10 0 0 1 10 -10 H345 a10 10 0 0 1 10 10 V1450 Z" fill="#8e5bd6"/>
+<text x="114" y="1436" font-size="16" font-weight="700" fill="#fff">registro_global</text>
+<rect x="108" y="1458" width="20" height="14" rx="3" fill="#f5b700"/><text x="118" y="1469" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="154" y="1470" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="345" y="1470" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="102" y="1476" width="251" height="22" fill="#f4f5f8"/>
+<text x="154" y="1492" font-size="13"  fill="#1f2430">creado</text>
+<text x="345" y="1492" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="108" y="1502" width="20" height="14" rx="3" fill="#5b6bff"/><text x="118" y="1513" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="154" y="1514" font-size="13"  fill="#1f2430">cuenta</text>
+<text x="345" y="1514" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="102" y="1520" width="251" height="22" fill="#f4f5f8"/>
+<text x="154" y="1536" font-size="13"  fill="#1f2430">accion</text>
+<text x="345" y="1536" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(40)</text>
+<text x="154" y="1558" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="345" y="1558" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="102" y="1564" width="251" height="22" fill="#f4f5f8"/>
+<text x="154" y="1580" font-size="13"  fill="#1f2430">sku</text>
+<text x="345" y="1580" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="154" y="1602" font-size="13"  fill="#1f2430">resultado</text>
+<text x="345" y="1602" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(10)</text>
+<rect x="102" y="1608" width="251" height="22" fill="#f4f5f8"/>
+<text x="154" y="1624" font-size="13"  fill="#1f2430">detalle</text>
+<text x="345" y="1624" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(500)</text>
+<g filter="url(#sh)"><rect x="950" y="440" width="250" height="160" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M950 480 V450 a10 10 0 0 1 10 -10 H1190 a10 10 0 0 1 10 10 V480 Z" fill="#e08a00"/>
+<text x="964" y="466" font-size="16" font-weight="700" fill="#fff">categoria</text>
+<rect x="1120.4" y="451" width="71.6" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="1156.2" y="464" font-size="10" font-weight="700" fill="#e08a00" text-anchor="middle">REPLICADA</text>
+<rect x="958" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="1004" y="500" font-size="13" font-weight="700" fill="#1f2430">codigo</text>
+<text x="1190" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="952" y="506" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="522" font-size="13"  fill="#1f2430">nombre</text>
+<text x="1190" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="1004" y="544" font-size="13"  fill="#1f2430">imagen</text>
+<text x="1190" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(255)</text>
+<rect x="952" y="550" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="566" font-size="13"  fill="#1f2430">orden</text>
+<text x="1190" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<text x="1004" y="588" font-size="13"  fill="#1f2430">activa</text>
+<text x="1190" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="1380" y="440" width="282" height="116" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M1380 480 V450 a10 10 0 0 1 10 -10 H1652 a10 10 0 0 1 10 10 V480 Z" fill="#e08a00"/>
+<text x="1394" y="466" font-size="16" font-weight="700" fill="#fff">categoria_producto</text>
+<rect x="1582.4" y="451" width="71.6" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="1618.2" y="464" font-size="10" font-weight="700" fill="#e08a00" text-anchor="middle">REPLICADA</text>
+<rect x="1388" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1411" y="488" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1421" y="499" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1434" y="500" font-size="13" font-weight="700" fill="#1f2430">categoria</text>
+<text x="1652" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="1382" y="506" width="278" height="22" fill="#f4f5f8"/>
+<rect x="1388" y="510" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="521" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1411" y="510" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1421" y="521" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1434" y="522" font-size="13" font-weight="700" fill="#1f2430">sku</text>
+<text x="1652" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="1434" y="544" font-size="13"  fill="#1f2430">posicion</text>
+<text x="1652" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<g filter="url(#sh)"><rect x="1380" y="720" width="250" height="182" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M1380 760 V730 a10 10 0 0 1 10 -10 H1620 a10 10 0 0 1 10 10 V760 Z" fill="#e08a00"/>
+<text x="1394" y="746" font-size="16" font-weight="700" fill="#fff">producto</text>
+<rect x="1550.4" y="731" width="71.6" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="1586.2" y="744" font-size="10" font-weight="700" fill="#e08a00" text-anchor="middle">REPLICADA</text>
+<rect x="1388" y="768" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="779" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="1434" y="780" font-size="13" font-weight="700" fill="#1f2430">sku</text>
+<text x="1620" y="780" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="1382" y="786" width="246" height="22" fill="#f4f5f8"/>
+<text x="1434" y="802" font-size="13"  fill="#1f2430">nombre</text>
+<text x="1620" y="802" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="1434" y="824" font-size="13"  fill="#1f2430">descripcion</text>
+<text x="1620" y="824" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="1382" y="830" width="246" height="22" fill="#f4f5f8"/>
+<text x="1434" y="846" font-size="13"  fill="#1f2430">imagen</text>
+<text x="1620" y="846" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(255)</text>
+<text x="1434" y="868" font-size="13"  fill="#1f2430">alt_imagen</text>
+<text x="1620" y="868" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="1382" y="874" width="246" height="22" fill="#f4f5f8"/>
+<text x="1434" y="890" font-size="13"  fill="#1f2430">activo</text>
+<text x="1620" y="890" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="950" y="1470" width="250" height="94" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M950 1510 V1480 a10 10 0 0 1 10 -10 H1190 a10 10 0 0 1 10 10 V1510 Z" fill="#e08a00"/>
+<text x="964" y="1496" font-size="16" font-weight="700" fill="#fff">grupo_extra</text>
+<rect x="1120.4" y="1481" width="71.6" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="1156.2" y="1494" font-size="10" font-weight="700" fill="#e08a00" text-anchor="middle">REPLICADA</text>
+<rect x="958" y="1518" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="1529" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="1004" y="1530" font-size="13" font-weight="700" fill="#1f2430">codigo</text>
+<text x="1190" y="1530" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="952" y="1536" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="1552" font-size="13"  fill="#1f2430">nombre</text>
+<text x="1190" y="1552" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<g filter="url(#sh)"><rect x="950" y="1250" width="250" height="160" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M950 1290 V1260 a10 10 0 0 1 10 -10 H1190 a10 10 0 0 1 10 10 V1290 Z" fill="#e08a00"/>
+<text x="964" y="1276" font-size="16" font-weight="700" fill="#fff">extra</text>
+<rect x="1120.4" y="1261" width="71.6" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="1156.2" y="1274" font-size="10" font-weight="700" fill="#e08a00" text-anchor="middle">REPLICADA</text>
+<rect x="958" y="1298" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="1309" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="1004" y="1310" font-size="13" font-weight="700" fill="#1f2430">codigo</text>
+<text x="1190" y="1310" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="952" y="1316" width="246" height="22" fill="#f4f5f8"/>
+<rect x="958" y="1320" width="20" height="14" rx="3" fill="#5b6bff"/><text x="968" y="1331" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1004" y="1332" font-size="13"  fill="#1f2430">grupo</text>
+<text x="1190" y="1332" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="1004" y="1354" font-size="13"  fill="#1f2430">nombre</text>
+<text x="1190" y="1354" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="952" y="1360" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="1376" font-size="13"  fill="#1f2430">pvp_adicional</text>
+<text x="1190" y="1376" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="1004" y="1398" font-size="13"  fill="#1f2430">activo</text>
+<text x="1190" y="1398" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="950" y="720" width="250" height="94" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M950 760 V730 a10 10 0 0 1 10 -10 H1190 a10 10 0 0 1 10 10 V760 Z" fill="#e08a00"/>
+<text x="964" y="746" font-size="16" font-weight="700" fill="#fff">producto_extra</text>
+<rect x="1120.4" y="731" width="71.6" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="1156.2" y="744" font-size="10" font-weight="700" fill="#e08a00" text-anchor="middle">REPLICADA</text>
+<rect x="958" y="768" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="779" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="981" y="768" width="20" height="14" rx="3" fill="#5b6bff"/><text x="991" y="779" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1004" y="780" font-size="13" font-weight="700" fill="#1f2430">sku</text>
+<text x="1190" y="780" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="952" y="786" width="246" height="22" fill="#f4f5f8"/>
+<rect x="958" y="790" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="801" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="981" y="790" width="20" height="14" rx="3" fill="#5b6bff"/><text x="991" y="801" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1004" y="802" font-size="13" font-weight="700" fill="#1f2430">extra</text>
+<text x="1190" y="802" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<g filter="url(#sh)"><rect x="1380" y="1000" width="250" height="160" rx="10" fill="#fff" stroke="#e08a00" stroke-width="2"/></g>
+<path d="M1380 1040 V1010 a10 10 0 0 1 10 -10 H1620 a10 10 0 0 1 10 10 V1040 Z" fill="#e08a00"/>
+<text x="1394" y="1026" font-size="16" font-weight="700" fill="#fff">oferta</text>
+<rect x="1388" y="1048" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="1059" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1411" y="1048" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1421" y="1059" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1434" y="1060" font-size="13" font-weight="700" fill="#1f2430">sucursal</text>
+<text x="1620" y="1060" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="1382" y="1066" width="246" height="22" fill="#f4f5f8"/>
+<rect x="1388" y="1070" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="1081" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1411" y="1070" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1421" y="1081" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1434" y="1082" font-size="13" font-weight="700" fill="#1f2430">sku</text>
+<text x="1620" y="1082" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="1434" y="1104" font-size="13"  fill="#1f2430">pvp</text>
+<text x="1620" y="1104" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<rect x="1382" y="1110" width="246" height="22" fill="#f4f5f8"/>
+<text x="1434" y="1126" font-size="13"  fill="#1f2430">iva_pct</text>
+<text x="1620" y="1126" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(5,2)</text>
+<text x="1434" y="1148" font-size="13"  fill="#1f2430">disponible</text>
+<text x="1620" y="1148" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="1380" y="1750" width="250" height="160" rx="10" fill="#fff" stroke="#10a58a" stroke-width="2"/></g>
+<path d="M1380 1790 V1760 a10 10 0 0 1 10 -10 H1620 a10 10 0 0 1 10 10 V1790 Z" fill="#10a58a"/>
+<text x="1394" y="1776" font-size="16" font-weight="700" fill="#fff">inventario</text>
+<rect x="1388" y="1798" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="1809" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1411" y="1798" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1421" y="1809" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1434" y="1810" font-size="13" font-weight="700" fill="#1f2430">sucursal</text>
+<text x="1620" y="1810" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="1382" y="1816" width="246" height="22" fill="#f4f5f8"/>
+<rect x="1388" y="1820" width="20" height="14" rx="3" fill="#f5b700"/><text x="1398" y="1831" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1411" y="1820" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1421" y="1831" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1434" y="1832" font-size="13" font-weight="700" fill="#1f2430">sku</text>
+<text x="1620" y="1832" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="1434" y="1854" font-size="13"  fill="#1f2430">existencias</text>
+<text x="1620" y="1854" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="1382" y="1860" width="246" height="22" fill="#f4f5f8"/>
+<text x="1434" y="1876" font-size="13"  fill="#1f2430">minimo</text>
+<text x="1620" y="1876" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<text x="1434" y="1898" font-size="13"  fill="#1f2430">actualizado</text>
+<text x="1620" y="1898" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<g filter="url(#sh)"><rect x="1810" y="1750" width="309" height="248" rx="10" fill="#fff" stroke="#10a58a" stroke-width="2"/></g>
+<path d="M1810 1790 V1760 a10 10 0 0 1 10 -10 H2109 a10 10 0 0 1 10 10 V1790 Z" fill="#10a58a"/>
+<text x="1824" y="1776" font-size="16" font-weight="700" fill="#fff">movimiento_inventario</text>
+<rect x="1818" y="1798" width="20" height="14" rx="3" fill="#f5b700"/><text x="1828" y="1809" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="1864" y="1810" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="2109" y="1810" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="1812" y="1816" width="305" height="22" fill="#f4f5f8"/>
+<rect x="1818" y="1820" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1828" y="1831" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1864" y="1832" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="2109" y="1832" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="1818" y="1842" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1828" y="1853" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1864" y="1854" font-size="13"  fill="#1f2430">sku</text>
+<text x="2109" y="1854" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="1812" y="1860" width="305" height="22" fill="#f4f5f8"/>
+<text x="1864" y="1876" font-size="13"  fill="#1f2430">tipo</text>
+<text x="2109" y="1876" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(10)</text>
+<text x="1864" y="1898" font-size="13"  fill="#1f2430">cantidad</text>
+<text x="2109" y="1898" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="1812" y="1904" width="305" height="22" fill="#f4f5f8"/>
+<rect x="1818" y="1908" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1828" y="1919" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1864" y="1920" font-size="13"  fill="#1f2430">pedido</text>
+<text x="2109" y="1920" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<text x="1864" y="1942" font-size="13"  fill="#1f2430">motivo</text>
+<text x="2109" y="1942" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="1812" y="1948" width="305" height="22" fill="#f4f5f8"/>
+<text x="1864" y="1964" font-size="13"  fill="#1f2430">cuenta</text>
+<text x="2109" y="1964" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<text x="1864" y="1986" font-size="13"  fill="#1f2430">creado</text>
+<text x="2109" y="1986" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<g filter="url(#sh)"><rect x="950" y="1960" width="250" height="204" rx="10" fill="#fff" stroke="#10a58a" stroke-width="2"/></g>
+<path d="M950 2000 V1970 a10 10 0 0 1 10 -10 H1190 a10 10 0 0 1 10 10 V2000 Z" fill="#10a58a"/>
+<text x="964" y="1986" font-size="16" font-weight="700" fill="#fff">promocion</text>
+<rect x="958" y="2008" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="2019" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="1004" y="2020" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="1190" y="2020" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="952" y="2026" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="2042" font-size="13"  fill="#1f2430">nombre</text>
+<text x="1190" y="2042" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="1004" y="2064" font-size="13"  fill="#1f2430">porcentaje</text>
+<text x="1190" y="2064" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(5,2)</text>
+<rect x="952" y="2070" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="2086" font-size="13"  fill="#1f2430">inicio</text>
+<text x="1190" y="2086" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<text x="1004" y="2108" font-size="13"  fill="#1f2430">fin</text>
+<text x="1190" y="2108" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="952" y="2114" width="246" height="22" fill="#f4f5f8"/>
+<text x="1004" y="2130" font-size="13"  fill="#1f2430">activa</text>
+<text x="1190" y="2130" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<text x="1004" y="2152" font-size="13"  fill="#1f2430">creada</text>
+<text x="1190" y="2152" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<g filter="url(#sh)"><rect x="950" y="1750" width="282" height="116" rx="10" fill="#fff" stroke="#10a58a" stroke-width="2"/></g>
+<path d="M950 1790 V1760 a10 10 0 0 1 10 -10 H1222 a10 10 0 0 1 10 10 V1790 Z" fill="#10a58a"/>
+<text x="964" y="1776" font-size="16" font-weight="700" fill="#fff">promocion_producto</text>
+<rect x="958" y="1798" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="1809" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="981" y="1798" width="20" height="14" rx="3" fill="#5b6bff"/><text x="991" y="1809" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1004" y="1810" font-size="13" font-weight="700" fill="#1f2430">promocion</text>
+<text x="1222" y="1810" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="952" y="1816" width="278" height="22" fill="#f4f5f8"/>
+<rect x="958" y="1820" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="1831" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="981" y="1820" width="20" height="14" rx="3" fill="#5b6bff"/><text x="991" y="1831" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1004" y="1832" font-size="13" font-weight="700" fill="#1f2430">sucursal</text>
+<text x="1222" y="1832" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="958" y="1842" width="20" height="14" rx="3" fill="#f5b700"/><text x="968" y="1853" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="981" y="1842" width="20" height="14" rx="3" fill="#5b6bff"/><text x="991" y="1853" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="1004" y="1854" font-size="13" font-weight="700" fill="#1f2430">sku</text>
+<text x="1222" y="1854" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<g filter="url(#sh)"><rect x="2400" y="440" width="250" height="182" rx="10" fill="#fff" stroke="#e4002b" stroke-width="2"/></g>
+<path d="M2400 480 V450 a10 10 0 0 1 10 -10 H2640 a10 10 0 0 1 10 10 V480 Z" fill="#e4002b"/>
+<text x="2414" y="466" font-size="16" font-weight="700" fill="#fff">cliente</text>
+<rect x="2408" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="2418" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="2454" y="500" font-size="13" font-weight="700" fill="#1f2430">documento</text>
+<text x="2640" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<rect x="2402" y="506" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="522" font-size="13"  fill="#1f2430">tipo</text>
+<text x="2640" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<text x="2454" y="544" font-size="13"  fill="#1f2430">nombre</text>
+<text x="2640" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="2402" y="550" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="566" font-size="13"  fill="#1f2430">direccion</text>
+<text x="2640" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="2454" y="588" font-size="13"  fill="#1f2430">telefono</text>
+<text x="2640" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(16)</text>
+<rect x="2402" y="594" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="610" font-size="13"  fill="#1f2430">email</text>
+<text x="2640" y="610" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(150)</text>
+<g filter="url(#sh)"><rect x="2400" y="720" width="250" height="292" rx="10" fill="#fff" stroke="#e4002b" stroke-width="2"/></g>
+<path d="M2400 760 V730 a10 10 0 0 1 10 -10 H2640 a10 10 0 0 1 10 10 V760 Z" fill="#e4002b"/>
+<text x="2414" y="746" font-size="16" font-weight="700" fill="#fff">pedido</text>
+<rect x="2408" y="768" width="20" height="14" rx="3" fill="#f5b700"/><text x="2418" y="779" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="2454" y="780" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="2640" y="780" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="2402" y="786" width="246" height="22" fill="#f4f5f8"/>
+<rect x="2408" y="790" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2418" y="801" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2454" y="802" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="2640" y="802" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="2408" y="812" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2418" y="823" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2454" y="824" font-size="13"  fill="#1f2430">kiosco</text>
+<text x="2640" y="824" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="2402" y="830" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="846" font-size="13"  fill="#1f2430">creado</text>
+<text x="2640" y="846" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<text x="2454" y="868" font-size="13"  fill="#1f2430">modalidad</text>
+<text x="2640" y="868" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="2402" y="874" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="890" font-size="13"  fill="#1f2430">estado</text>
+<text x="2640" y="890" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="2408" y="900" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2418" y="911" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2454" y="912" font-size="13"  fill="#1f2430">cliente</text>
+<text x="2640" y="912" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<rect x="2402" y="918" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="934" font-size="13"  fill="#1f2430">donacion</text>
+<text x="2640" y="934" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="2454" y="956" font-size="13"  fill="#1f2430">socio</text>
+<text x="2640" y="956" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="2402" y="962" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="978" font-size="13"  fill="#1f2430">puntos_ofrecidos</text>
+<text x="2640" y="978" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<text x="2454" y="1000" font-size="13"  fill="#1f2430">puntos_acreditados</text>
+<text x="2640" y="1000" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<g filter="url(#sh)"><rect x="1960" y="720" width="250" height="226" rx="10" fill="#fff" stroke="#e4002b" stroke-width="2"/></g>
+<path d="M1960 760 V730 a10 10 0 0 1 10 -10 H2200 a10 10 0 0 1 10 10 V760 Z" fill="#e4002b"/>
+<text x="1974" y="746" font-size="16" font-weight="700" fill="#fff">detalle</text>
+<rect x="1968" y="768" width="20" height="14" rx="3" fill="#f5b700"/><text x="1978" y="779" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="2014" y="780" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="2200" y="780" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="1962" y="786" width="246" height="22" fill="#f4f5f8"/>
+<rect x="1968" y="790" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1978" y="801" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2014" y="802" font-size="13"  fill="#1f2430">pedido</text>
+<text x="2200" y="802" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="1968" y="812" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1978" y="823" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2014" y="824" font-size="13"  fill="#1f2430">sku</text>
+<text x="2200" y="824" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="1962" y="830" width="246" height="22" fill="#f4f5f8"/>
+<text x="2014" y="846" font-size="13"  fill="#1f2430">nombre</text>
+<text x="2200" y="846" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="2014" y="868" font-size="13"  fill="#1f2430">cantidad</text>
+<text x="2200" y="868" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="1962" y="874" width="246" height="22" fill="#f4f5f8"/>
+<text x="2014" y="890" font-size="13"  fill="#1f2430">pvp_unitario</text>
+<text x="2200" y="890" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="2014" y="912" font-size="13"  fill="#1f2430">iva_pct</text>
+<text x="2200" y="912" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(5,2)</text>
+<rect x="1962" y="918" width="246" height="22" fill="#f4f5f8"/>
+<text x="2014" y="934" font-size="13"  fill="#1f2430">descuento</text>
+<text x="2200" y="934" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<g filter="url(#sh)"><rect x="1960" y="1060" width="250" height="182" rx="10" fill="#fff" stroke="#e4002b" stroke-width="2"/></g>
+<path d="M1960 1100 V1070 a10 10 0 0 1 10 -10 H2200 a10 10 0 0 1 10 10 V1100 Z" fill="#e4002b"/>
+<text x="1974" y="1086" font-size="16" font-weight="700" fill="#fff">detalle_extra</text>
+<rect x="1968" y="1108" width="20" height="14" rx="3" fill="#f5b700"/><text x="1978" y="1119" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1991" y="1108" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2001" y="1119" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2014" y="1120" font-size="13" font-weight="700" fill="#1f2430">detalle</text>
+<text x="2200" y="1120" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="1962" y="1126" width="246" height="22" fill="#f4f5f8"/>
+<rect x="1968" y="1130" width="20" height="14" rx="3" fill="#f5b700"/><text x="1978" y="1141" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="1991" y="1130" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2001" y="1141" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2014" y="1142" font-size="13" font-weight="700" fill="#1f2430">extra</text>
+<text x="2200" y="1142" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="1968" y="1152" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1978" y="1163" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2014" y="1164" font-size="13"  fill="#1f2430">sku</text>
+<text x="2200" y="1164" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="1962" y="1170" width="246" height="22" fill="#f4f5f8"/>
+<text x="2014" y="1186" font-size="13"  fill="#1f2430">nombre</text>
+<text x="2200" y="1186" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="2014" y="1208" font-size="13"  fill="#1f2430">unidades_por_producto</text>
+<text x="2200" y="1208" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="1962" y="1214" width="246" height="22" fill="#f4f5f8"/>
+<text x="2014" y="1230" font-size="13"  fill="#1f2430">pvp_unitario</text>
+<text x="2200" y="1230" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<g filter="url(#sh)"><rect x="2840" y="440" width="255" height="204" rx="10" fill="#fff" stroke="#e4002b" stroke-width="2"/></g>
+<path d="M2840 480 V450 a10 10 0 0 1 10 -10 H3085 a10 10 0 0 1 10 10 V480 Z" fill="#e4002b"/>
+<text x="2854" y="466" font-size="16" font-weight="700" fill="#fff">receptor_pedido</text>
+<rect x="2848" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="2858" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="2871" y="488" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2881" y="499" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2894" y="500" font-size="13" font-weight="700" fill="#1f2430">pedido</text>
+<text x="3085" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="2842" y="506" width="251" height="22" fill="#f4f5f8"/>
+<rect x="2848" y="510" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2858" y="521" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2894" y="522" font-size="13"  fill="#1f2430">documento</text>
+<text x="3085" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<text x="2894" y="544" font-size="13"  fill="#1f2430">tipo</text>
+<text x="3085" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(16)</text>
+<rect x="2842" y="550" width="251" height="22" fill="#f4f5f8"/>
+<text x="2894" y="566" font-size="13"  fill="#1f2430">nombre</text>
+<text x="3085" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="2894" y="588" font-size="13"  fill="#1f2430">direccion</text>
+<text x="3085" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="2842" y="594" width="251" height="22" fill="#f4f5f8"/>
+<text x="2894" y="610" font-size="13"  fill="#1f2430">telefono</text>
+<text x="3085" y="610" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(16)</text>
+<text x="2894" y="632" font-size="13"  fill="#1f2430">email</text>
+<text x="3085" y="632" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(150)</text>
+<g filter="url(#sh)"><rect x="2840" y="760" width="250" height="94" rx="10" fill="#fff" stroke="#e4002b" stroke-width="2"/></g>
+<path d="M2840 800 V770 a10 10 0 0 1 10 -10 H3080 a10 10 0 0 1 10 10 V800 Z" fill="#e4002b"/>
+<text x="2854" y="786" font-size="16" font-weight="700" fill="#fff">acceso_pedido</text>
+<rect x="2848" y="808" width="20" height="14" rx="3" fill="#f5b700"/><text x="2858" y="819" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="2871" y="808" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2881" y="819" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2894" y="820" font-size="13" font-weight="700" fill="#1f2430">pedido</text>
+<text x="3080" y="820" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="2842" y="826" width="246" height="22" fill="#f4f5f8"/>
+<text x="2894" y="842" font-size="13"  fill="#1f2430">token_hash</text>
+<text x="3080" y="842" font-size="11.5" fill="#7b8294" text-anchor="end">binary(32)</text>
+<g filter="url(#sh)"><rect x="3660" y="1000" width="250" height="116" rx="10" fill="#fff" stroke="#d63384" stroke-width="2"/></g>
+<path d="M3660 1040 V1010 a10 10 0 0 1 10 -10 H3900 a10 10 0 0 1 10 10 V1040 Z" fill="#d63384"/>
+<text x="3674" y="1026" font-size="16" font-weight="700" fill="#fff">metodo_pago</text>
+<rect x="3668" y="1048" width="20" height="14" rx="3" fill="#f5b700"/><text x="3678" y="1059" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="3714" y="1060" font-size="13" font-weight="700" fill="#1f2430">codigo</text>
+<text x="3900" y="1060" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="3662" y="1066" width="246" height="22" fill="#f4f5f8"/>
+<text x="3714" y="1082" font-size="13"  fill="#1f2430">nombre</text>
+<text x="3900" y="1082" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="3714" y="1104" font-size="13"  fill="#1f2430">activo</text>
+<text x="3900" y="1104" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<g filter="url(#sh)"><rect x="3300" y="900" width="250" height="402" rx="10" fill="#fff" stroke="#d63384" stroke-width="2"/></g>
+<path d="M3300 940 V910 a10 10 0 0 1 10 -10 H3540 a10 10 0 0 1 10 10 V940 Z" fill="#d63384"/>
+<text x="3314" y="926" font-size="16" font-weight="700" fill="#fff">pago</text>
+<rect x="3308" y="948" width="20" height="14" rx="3" fill="#f5b700"/><text x="3318" y="959" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="3354" y="960" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="3540" y="960" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="3302" y="966" width="246" height="22" fill="#f4f5f8"/>
+<rect x="3308" y="970" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="3318" y="981" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text>
+<text x="3354" y="982" font-size="13"  fill="#1f2430">solicitud</text>
+<text x="3540" y="982" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="3308" y="992" width="20" height="14" rx="3" fill="#5b6bff"/><text x="3318" y="1003" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="3354" y="1004" font-size="13"  fill="#1f2430">pedido</text>
+<text x="3540" y="1004" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="3302" y="1010" width="246" height="22" fill="#f4f5f8"/>
+<rect x="3308" y="1014" width="20" height="14" rx="3" fill="#5b6bff"/><text x="3318" y="1025" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="3354" y="1026" font-size="13"  fill="#1f2430">metodo</text>
+<text x="3540" y="1026" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="3354" y="1048" font-size="13"  fill="#1f2430">estado</text>
+<text x="3540" y="1048" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="3302" y="1054" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="1070" font-size="13"  fill="#1f2430">monto</text>
+<text x="3540" y="1070" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="3354" y="1092" font-size="13"  fill="#1f2430">fecha</text>
+<text x="3540" y="1092" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="3302" y="1098" width="246" height="22" fill="#f4f5f8"/>
+<rect x="3308" y="1102" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="3318" y="1113" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text>
+<text x="3354" y="1114" font-size="13"  fill="#1f2430">referencia</text>
+<text x="3540" y="1114" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="3354" y="1136" font-size="13"  fill="#1f2430">proveedor</text>
+<text x="3540" y="1136" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="3302" y="1142" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="1158" font-size="13"  fill="#1f2430">terminal</text>
+<text x="3540" y="1158" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="3354" y="1180" font-size="13"  fill="#1f2430">lote</text>
+<text x="3540" y="1180" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="3302" y="1186" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="1202" font-size="13"  fill="#1f2430">comercio</text>
+<text x="3540" y="1202" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="3354" y="1224" font-size="13"  fill="#1f2430">canal</text>
+<text x="3540" y="1224" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="3302" y="1230" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="1246" font-size="13"  fill="#1f2430">marca</text>
+<text x="3540" y="1246" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="3354" y="1268" font-size="13"  fill="#1f2430">tipo_tarjeta</text>
+<text x="3540" y="1268" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="3302" y="1274" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="1290" font-size="13"  fill="#1f2430">ultimos4</text>
+<text x="3540" y="1290" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(4)</text>
+<g filter="url(#sh)"><rect x="3300" y="440" width="250" height="226" rx="10" fill="#fff" stroke="#d63384" stroke-width="2"/></g>
+<path d="M3300 480 V450 a10 10 0 0 1 10 -10 H3540 a10 10 0 0 1 10 10 V480 Z" fill="#d63384"/>
+<text x="3314" y="466" font-size="16" font-weight="700" fill="#fff">ticket</text>
+<rect x="3308" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="3318" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<rect x="3331" y="488" width="20" height="14" rx="3" fill="#5b6bff"/><text x="3341" y="499" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="3354" y="500" font-size="13" font-weight="700" fill="#1f2430">pedido</text>
+<text x="3540" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="3302" y="506" width="246" height="22" fill="#f4f5f8"/>
+<rect x="3308" y="510" width="20" height="14" rx="3" fill="#5b6bff"/><text x="3318" y="521" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="3354" y="522" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="3540" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<text x="3354" y="544" font-size="13"  fill="#1f2430">dia</text>
+<text x="3540" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">date</text>
+<rect x="3302" y="550" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="566" font-size="13"  fill="#1f2430">turno</text>
+<text x="3540" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<text x="3354" y="588" font-size="13"  fill="#1f2430">codigo_retiro</text>
+<text x="3540" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">calculado</text>
+<rect x="3302" y="594" width="246" height="22" fill="#f4f5f8"/>
+<rect x="3308" y="598" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="3318" y="609" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text>
+<text x="3354" y="610" font-size="13"  fill="#1f2430">token_qr</text>
+<text x="3540" y="610" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<text x="3354" y="632" font-size="13"  fill="#1f2430">emitido</text>
+<text x="3540" y="632" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="3302" y="638" width="246" height="22" fill="#f4f5f8"/>
+<text x="3354" y="654" font-size="13"  fill="#1f2430">version_app</text>
+<text x="3540" y="654" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<g filter="url(#sh)"><rect x="3640" y="440" width="708" height="402" rx="10" fill="#fff" stroke="#d63384" stroke-width="2"/></g>
+<path d="M3640 480 V450 a10 10 0 0 1 10 -10 H4338 a10 10 0 0 1 10 10 V480 Z" fill="#d63384"/>
+<text x="3654" y="466" font-size="16" font-weight="700" fill="#fff">factura</text>
+<rect x="3648" y="488" width="20" height="14" rx="3" fill="#f5b700"/><text x="3658" y="499" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="3694" y="500" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="3984" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="3642" y="506" width="350" height="22" fill="#f4f5f8"/>
+<rect x="3648" y="510" width="20" height="14" rx="3" fill="#5b6bff"/><text x="3658" y="521" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="3694" y="522" font-size="13"  fill="#1f2430">pedido</text>
+<text x="3984" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<text x="3694" y="544" font-size="13"  fill="#1f2430">establecimiento</text>
+<text x="3984" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<rect x="3642" y="550" width="350" height="22" fill="#f4f5f8"/>
+<text x="3694" y="566" font-size="13"  fill="#1f2430">punto_emision</text>
+<text x="3984" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(3)</text>
+<text x="3694" y="588" font-size="13"  fill="#1f2430">secuencial</text>
+<text x="3984" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="3642" y="594" width="350" height="22" fill="#f4f5f8"/>
+<text x="3694" y="610" font-size="13"  fill="#1f2430">numero</text>
+<text x="3984" y="610" font-size="11.5" fill="#7b8294" text-anchor="end">calculado</text>
+<text x="3694" y="632" font-size="13"  fill="#1f2430">transaccion_pos</text>
+<text x="3984" y="632" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<rect x="3642" y="638" width="350" height="22" fill="#f4f5f8"/>
+<text x="3694" y="654" font-size="13"  fill="#1f2430">referencia_interna</text>
+<text x="3984" y="654" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(64)</text>
+<text x="3694" y="676" font-size="13"  fill="#1f2430">fecha</text>
+<text x="3984" y="676" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="3642" y="682" width="350" height="22" fill="#f4f5f8"/>
+<text x="3694" y="698" font-size="13"  fill="#1f2430">ambiente</text>
+<text x="3984" y="698" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<text x="3694" y="720" font-size="13"  fill="#1f2430">tipo_emision</text>
+<text x="3984" y="720" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<rect x="3642" y="726" width="350" height="22" fill="#f4f5f8"/>
+<text x="3694" y="742" font-size="13"  fill="#1f2430">resolucion_especial</text>
+<text x="3984" y="742" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="3694" y="764" font-size="13"  fill="#1f2430">resolucion_gran_contribuyente</text>
+<text x="3984" y="764" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="3642" y="770" width="350" height="22" fill="#f4f5f8"/>
+<rect x="3648" y="774" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="3658" y="785" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text>
+<text x="3694" y="786" font-size="13"  fill="#1f2430">clave_acceso</text>
+<text x="3984" y="786" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(49)</text>
+<text x="3694" y="808" font-size="13"  fill="#1f2430">emisor_ruc</text>
+<text x="3984" y="808" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<rect x="3642" y="814" width="350" height="22" fill="#f4f5f8"/>
+<text x="3694" y="830" font-size="13"  fill="#1f2430">emisor_nombre</text>
+<text x="3984" y="830" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="4048" y="500" font-size="13"  fill="#1f2430">matriz</text>
+<text x="4338" y="500" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="3996" y="506" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="522" font-size="13"  fill="#1f2430">direccion_sucursal</text>
+<text x="4338" y="522" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="4048" y="544" font-size="13"  fill="#1f2430">obligado_contabilidad</text>
+<text x="4338" y="544" font-size="11.5" fill="#7b8294" text-anchor="end">bit</text>
+<rect x="3996" y="550" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="566" font-size="13"  fill="#1f2430">tipo_cliente</text>
+<text x="4338" y="566" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(30)</text>
+<text x="4048" y="588" font-size="13"  fill="#1f2430">documento</text>
+<text x="4338" y="588" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<rect x="3996" y="594" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="610" font-size="13"  fill="#1f2430">nombre_cliente</text>
+<text x="4338" y="610" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="4048" y="632" font-size="13"  fill="#1f2430">direccion_cliente</text>
+<text x="4338" y="632" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="3996" y="638" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="654" font-size="13"  fill="#1f2430">telefono_cliente</text>
+<text x="4338" y="654" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(16)</text>
+<text x="4048" y="676" font-size="13"  fill="#1f2430">email_cliente</text>
+<text x="4338" y="676" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(150)</text>
+<rect x="3996" y="682" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="698" font-size="13"  fill="#1f2430">subtotal</text>
+<text x="4338" y="698" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="4048" y="720" font-size="13"  fill="#1f2430">descuento</text>
+<text x="4338" y="720" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<rect x="3996" y="726" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="742" font-size="13"  fill="#1f2430">iva</text>
+<text x="4338" y="742" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="4048" y="764" font-size="13"  fill="#1f2430">total_productos</text>
+<text x="4338" y="764" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<rect x="3996" y="770" width="350" height="22" fill="#f4f5f8"/>
+<text x="4048" y="786" font-size="13"  fill="#1f2430">donacion</text>
+<text x="4338" y="786" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<text x="4048" y="808" font-size="13"  fill="#1f2430">total_cobrado</text>
+<text x="4338" y="808" font-size="11.5" fill="#7b8294" text-anchor="end">decimal(12,2)</text>
+<g filter="url(#sh)"><rect x="2400" y="1460" width="250" height="226" rx="10" fill="#fff" stroke="#2e9e4f" stroke-width="2"/></g>
+<path d="M2400 1500 V1470 a10 10 0 0 1 10 -10 H2640 a10 10 0 0 1 10 10 V1500 Z" fill="#2e9e4f"/>
+<text x="2414" y="1486" font-size="16" font-weight="700" fill="#fff">socio</text>
+<rect x="2551.2" y="1471" width="90.80000000000001" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="2596.6" y="1484" font-size="10" font-weight="700" fill="#2e9e4f" text-anchor="middle">SINCRONIZADA</text>
+<rect x="2408" y="1508" width="20" height="14" rx="3" fill="#f5b700"/><text x="2418" y="1519" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="2454" y="1520" font-size="13" font-weight="700" fill="#1f2430">celular</text>
+<text x="2640" y="1520" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="2402" y="1526" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="1542" font-size="13"  fill="#1f2430">nombre</text>
+<text x="2640" y="1542" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="2408" y="1552" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2418" y="1563" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2454" y="1564" font-size="13"  fill="#1f2430">cliente</text>
+<text x="2640" y="1564" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(13)</text>
+<rect x="2402" y="1570" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="1586" font-size="13"  fill="#1f2430">creado</text>
+<text x="2640" y="1586" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<text x="2454" y="1608" font-size="13"  fill="#1f2430">ultima_compra</text>
+<text x="2640" y="1608" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="2402" y="1614" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="1630" font-size="13"  fill="#1f2430">acumulados</text>
+<text x="2640" y="1630" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<text x="2454" y="1652" font-size="13"  fill="#1f2430">canjeados</text>
+<text x="2640" y="1652" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="2402" y="1658" width="246" height="22" fill="#f4f5f8"/>
+<text x="2454" y="1674" font-size="13"  fill="#1f2430">saldo</text>
+<text x="2640" y="1674" font-size="11.5" fill="#7b8294" text-anchor="end">calculado</text>
+<g filter="url(#sh)"><rect x="2840" y="1460" width="273" height="226" rx="10" fill="#fff" stroke="#2e9e4f" stroke-width="2"/></g>
+<path d="M2840 1500 V1470 a10 10 0 0 1 10 -10 H3103 a10 10 0 0 1 10 10 V1500 Z" fill="#2e9e4f"/>
+<text x="2854" y="1486" font-size="16" font-weight="700" fill="#fff">movimiento_puntos</text>
+<rect x="3014.2" y="1471" width="90.80000000000001" height="18" rx="9" fill="#fff" fill-opacity="0.95"/><text x="3059.6" y="1484" font-size="10" font-weight="700" fill="#2e9e4f" text-anchor="middle">SINCRONIZADA</text>
+<rect x="2848" y="1508" width="20" height="14" rx="3" fill="#f5b700"/><text x="2858" y="1519" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text>
+<text x="2894" y="1520" font-size="13" font-weight="700" fill="#1f2430">id</text>
+<text x="3103" y="1520" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="2842" y="1526" width="269" height="22" fill="#f4f5f8"/>
+<rect x="2848" y="1530" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2858" y="1541" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2894" y="1542" font-size="13"  fill="#1f2430">celular</text>
+<text x="3103" y="1542" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<rect x="2848" y="1552" width="20" height="14" rx="3" fill="#5b6bff"/><text x="2858" y="1563" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text>
+<text x="2894" y="1564" font-size="13"  fill="#1f2430">pedido</text>
+<text x="3103" y="1564" font-size="11.5" fill="#7b8294" text-anchor="end">uuid</text>
+<rect x="2842" y="1570" width="269" height="22" fill="#f4f5f8"/>
+<text x="2894" y="1586" font-size="13"  fill="#1f2430">tipo</text>
+<text x="3103" y="1586" font-size="11.5" fill="#7b8294" text-anchor="end">varchar(10)</text>
+<text x="2894" y="1608" font-size="13"  fill="#1f2430">puntos</text>
+<text x="3103" y="1608" font-size="11.5" fill="#7b8294" text-anchor="end">int</text>
+<rect x="2842" y="1614" width="269" height="22" fill="#f4f5f8"/>
+<text x="2894" y="1630" font-size="13"  fill="#1f2430">motivo</text>
+<text x="3103" y="1630" font-size="11.5" fill="#7b8294" text-anchor="end">nvarchar(255)</text>
+<text x="2894" y="1652" font-size="13"  fill="#1f2430">creado</text>
+<text x="3103" y="1652" font-size="11.5" fill="#7b8294" text-anchor="end">datetimeoffset</text>
+<rect x="2842" y="1658" width="269" height="22" fill="#f4f5f8"/>
+<text x="2894" y="1674" font-size="13"  fill="#1f2430">sucursal</text>
+<text x="3103" y="1674" font-size="11.5" fill="#7b8294" text-anchor="end">char(3)</text>
+<g><rect x="482.5" y="839" width="55" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="510" y="854.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">posee</text></g>
+<g><rect x="662.5" y="684" width="55" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="690" y="699.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">tiene</text></g>
+<g><rect x="659.2" y="1109" width="61.599999999999994" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="690" y="1124.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">emplea</text></g>
+<g><rect x="426.1" y="979" width="107.8" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="480" y="994.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">numera turnos</text></g>
+<g><rect x="404.5" y="549" width="121" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="465" y="564.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">numera facturas</text></g>
+<g><rect x="1059.2" y="889" width="61.599999999999994" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1090" y="904.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">ofrece</text></g>
+<g><rect x="1469.3" y="944" width="81.4" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1510" y="959.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">se oferta</text></g>
+<g><rect x="1607.6" y="679" width="74.8" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1645" y="694.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">registra</text></g>
+<g><rect x="2455.9" y="659" width="68.19999999999999" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2490" y="674.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">realiza</text></g>
+<g><rect x="2272.6" y="909" width="74.8" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2310" y="924.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">contiene</text></g>
+<g><rect x="1742.7" y="819" width="94.6" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1790" y="834.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">se vende en</text></g>
+<g><rect x="2062.5" y="994" width="55" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2090" y="1009.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">lleva</text></g>
+<g><rect x="1587.7" y="1179" width="94.6" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1635" y="1194.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">se elige en</text></g>
+<g><rect x="1244.2" y="529" width="61.599999999999994" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1275" y="544.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">agrupa</text></g>
+<g><rect x="1469.3" y="629" width="81.4" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1510" y="644.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">pertenece</text></g>
+<g><rect x="1254.2" y="769" width="61.599999999999994" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1285" y="784.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">admite</text></g>
+<g><rect x="1022.8" y="1024" width="114.39999999999999" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1080" y="1039.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">compatible con</text></g>
+<g><rect x="1039.3" y="1429" width="81.4" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1080" y="1444.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">clasifica</text></g>
+<g><rect x="2922.7" y="939" width="94.6" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2970" y="954.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">se paga con</text></g>
+<g><rect x="3569.3" y="1069" width="81.4" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="3610" y="1084.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">método de</text></g>
+<g><rect x="3012.5" y="659" width="55" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="3040" y="674.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">emite</text></g>
+<g><rect x="3555.9" y="559" width="68.19999999999999" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="3590" y="574.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">origina</text></g>
+<g><rect x="2736.2" y="694" width="127.6" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2800" y="709.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">datos de factura</text></g>
+<g><rect x="2701" y="539" width="88" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2745" y="554.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">identifica</text></g>
+<g><rect x="2667.9" y="899" width="134.2" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2735" y="914.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">protege con clave</text></g>
+<g><rect x="440.8" y="1349" width="48.4" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="465" y="1364.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">abre</text></g>
+<g><rect x="427.6" y="1419" width="74.8" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="465" y="1434.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">registra</text></g>
+<g><rect x="1472.6" y="1444" width="74.8" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1510" y="1459.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">controla</text></g>
+<g><rect x="1532.5" y="1520" width="55" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1560" y="1535.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">mueve</text></g>
+<g><rect x="2199.3" y="1349" width="81.4" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2240" y="1364.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">descuenta</text></g>
+<g><rect x="1045.9" y="1904" width="68.19999999999999" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1080" y="1919.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">incluye</text></g>
+<g><rect x="1399.4" y="1520" width="101.19999999999999" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="1450" y="1535.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">en promoción</text></g>
+<g><rect x="2710.9" y="1579" width="68.19999999999999" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2745" y="1594.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">acumula</text></g>
+<g><rect x="2749.2" y="1349" width="61.599999999999994" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2780" y="1364.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">genera</text></g>
+<g><rect x="2312.7" y="1044" width="94.6" height="22" rx="11" fill="#fff" stroke="#3b4252" stroke-width="1.4"/><text x="2360" y="1059.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">se asocia a</text></g>
+<g><rect x="2433.2" y="1184" width="193.6" height="22" rx="11" fill="#fff" stroke="#7a8090" stroke-width="1.4"/><text x="2530" y="1199.5" font-size="12" font-style="italic" fill="#2b303b" text-anchor="middle">referencia lógica (sin FK)</text></g>
+<text x="100" y="78" font-size="44" font-weight="800" fill="#1b1f2a">Modelo Entidad–Relación · esquema <tspan fill="#e4002b">kfc</tspan></text>
+<text x="100" y="112" font-size="20" fill="#5a6172">Sistema de autoservicio KFC (kiosco) · 31 entidades · 36 relaciones · mismo esquema en cada sucursal</text>
+<g filter="url(#sh2)"><rect x="100" y="150" width="470" height="150" rx="4" fill="#ffe66d"/></g><text x="118" y="182" font-size="17" font-weight="800" fill="#3a3200">Base distribuida · 3 nodos</text><text x="118" y="210" font-size="14.5" fill="#3a3200">071 · SQL Server local   → KFC_Local</text><text x="118" y="232" font-size="14.5" fill="#3a3200">072 · Azure SQL Database → KFC_Azure</text><text x="118" y="254" font-size="14.5" fill="#3a3200">073 · AWS RDS SQL Server → KFC_AWS</text><text x="118" y="276" font-size="14.5" fill="#3a3200">Cada sucursal usa solo su propia base.</text>
+<g filter="url(#sh2)"><rect x="600" y="150" width="520" height="150" rx="4" fill="#9ff0c1"/></g><text x="618" y="182" font-size="17" font-weight="800" fill="#3a3200">Qué se replica y qué es local</text><text x="618" y="210" font-size="14.5" fill="#3a3200">REPLICADA: catálogo (producto, categoría, extras).</text><text x="618" y="232" font-size="14.5" fill="#3a3200">POR SUCURSAL: oferta, inventario, promoción, pedido,</text><text x="618" y="254" font-size="14.5" fill="#3a3200">ticket, factura y pago (se guardan solo en su nodo).</text><text x="618" y="276" font-size="14.5" fill="#3a3200">SINCRONIZADA: socio y puntos entre las 3 bases.</text>
+<g filter="url(#sh)"><rect x="1150" y="150" width="800" height="150" rx="10" fill="#fff" stroke="#d8dce3"/></g>
+<text x="1168" y="180" font-size="17" font-weight="800" fill="#1b1f2a">Leyenda (notación pata de gallo)</text>
+<line x1="1168" y1="210" x2="1228" y2="210" stroke="#3b4252" stroke-width="2"/><line x1="1180" y1="202" x2="1180" y2="218" stroke="#3b4252" stroke-width="2.4"/><line x1="1188" y1="202" x2="1188" y2="218" stroke="#3b4252" stroke-width="2.4"/><text x="1240" y="215" font-size="13.5" fill="#2b303b">1 · exactamente uno</text>
+<line x1="1168" y1="240" x2="1228" y2="240" stroke="#3b4252" stroke-width="2"/><line x1="1212" y1="232" x2="1228" y2="240" stroke="#3b4252" stroke-width="2"/><line x1="1212" y1="240" x2="1228" y2="240" stroke="#3b4252" stroke-width="2"/><line x1="1212" y1="248" x2="1228" y2="240" stroke="#3b4252" stroke-width="2"/><circle cx="1203" cy="240" r="5" fill="#fff" stroke="#3b4252" stroke-width="2"/><text x="1240" y="245" font-size="13.5" fill="#2b303b">0..N · cero o muchos</text>
+<line x1="1168" y1="270" x2="1228" y2="270" stroke="#3b4252" stroke-width="2"/><line x1="1212" y1="262" x2="1228" y2="270" stroke="#3b4252" stroke-width="2"/><line x1="1212" y1="270" x2="1228" y2="270" stroke="#3b4252" stroke-width="2"/><line x1="1212" y1="278" x2="1228" y2="270" stroke="#3b4252" stroke-width="2"/><line x1="1204" y1="262" x2="1204" y2="278" stroke="#3b4252" stroke-width="2.4"/><text x="1240" y="275" font-size="13.5" fill="#2b303b">1..N · uno o muchos</text>
+<line x1="1450" y1="210" x2="1510" y2="210" stroke="#3b4252" stroke-width="2"/><line x1="1500" y1="202" x2="1500" y2="218" stroke="#3b4252" stroke-width="2.4"/><circle cx="1489" cy="210" r="5" fill="#fff" stroke="#3b4252" stroke-width="2"/><text x="1522" y="215" font-size="13.5" fill="#2b303b">0..1 · cero o uno</text>
+<line x1="1450" y1="240" x2="1510" y2="240" stroke="#7a8090" stroke-width="2" stroke-dasharray="7 5"/><text x="1522" y="245" font-size="13.5" fill="#2b303b">Referencia lógica (sin FK)</text>
+<rect x="1450" y="256" width="20" height="14" rx="3" fill="#f5b700"/><text x="1460" y="267" font-size="9" font-weight="800" fill="#3a2e00" text-anchor="middle">PK</text><text x="1478" y="268" font-size="13.5" fill="#2b303b">clave primaria</text>
+<rect x="1600" y="256" width="20" height="14" rx="3" fill="#5b6bff"/><text x="1610" y="267" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">FK</text><text x="1628" y="268" font-size="13.5" fill="#2b303b">clave foránea</text>
+<rect x="1750" y="256" width="20" height="14" rx="3" fill="#9aa3b2"/><text x="1760" y="267" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">UQ</text><text x="1778" y="268" font-size="13.5" fill="#2b303b">única</text>
+</svg>
