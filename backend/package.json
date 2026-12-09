@@ -1,0 +1,23 @@
+{
+  "name": "kfc-kiosco-api",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node --env-file=.env src/servidor.js",
+    "test": "node --test test/*.test.js",
+    "start:071": "node --env-file=.env --env-file=.env.071 src/servidor.js",
+    "start:072": "node --env-file=.env --env-file=.env.072 src/servidor.js",
+    "start:073": "node --env-file=.env --env-file=.env.073 src/servidor.js"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "private": true,
+  "dependencies": {
+    "express": "5.3.0",
+    "msnodesqlv8": "6.3.0",
+    "mssql": "12.8.4",
+    "sharp": "^0.35.6"
+  }
+}

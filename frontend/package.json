@@ -1,0 +1,24 @@
+{
+  "name": "kfc-kiosco-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "dev:071": "vite --mode suc071",
+    "dev:072": "vite --mode suc072",
+    "dev:073": "vite --mode suc073",
+    "build": "vite build",
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "vite": "8.4.1"
+  }
+}

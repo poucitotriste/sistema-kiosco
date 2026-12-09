@@ -1,0 +1,20 @@
+# Credenciales y configuracion local
+.env
+.env.*
+!.env.example
+!.env.071
+!.env.072
+!.env.073
+!.env.suc071
+!.env.suc072
+!.env.suc073
+# Dependencias y compilados
+node_modules/
+dist/
+# Datos privados / respaldos
+sql/KFC_Local_Completa*.sql
+*.bak
+*.zip
+*.log
+respaldo_*/
+evidencias/
